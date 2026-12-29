@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <!-- Minimalist Human Body Silhouette (non-interactive context) -->
+  <g class="map-context-land" stroke-width="2" stroke-linejoin="round">
+    <path d="M300 32 C245 32 215 72 218 124 C220 156 238 182 260 194 L256 226 C210 232 152 254 134 294 L104 426 C98 450 116 462 134 452 L168 346 L176 540 C176 620 184 696 196 732 L404 732 C416 696 424 620 424 540 L432 346 L466 452 C484 462 502 450 496 426 L466 294 C448 254 390 232 344 226 L340 194 C362 182 380 156 382 124 C385 72 355 32 300 32 Z" />
+  </g>
+
+  <!-- 1. Brain -->
+  <path data-id="brain" stroke-width="2" stroke-linejoin="round"
+    d="M300 54 C264 54 242 78 244 106 C246 124 260 138 276 142 C284 146 294 144 300 138 C306 144 316 146 324 142 C340 138 354 124 356 106 C358 78 336 54 300 54 Z" />
+
+  <!-- 2. Lungs (paired group) -->
+  <g data-id="lungs" stroke-width="2" stroke-linejoin="round">
+    <path d="M276 266 C236 270 202 304 196 364 C192 396 208 416 236 414 C258 412 276 394 278 364 Z" />
+    <path d="M324 266 C364 270 398 304 404 364 C408 396 392 416 364 414 C342 412 324 394 322 364 Z" />
+  </g>
+
+  <!-- 3. Heart -->
+  <path data-id="heart" stroke-width="2" stroke-linejoin="round"
+    d="M304 316 C294 300 272 302 270 324 C268 348 292 370 314 386 C332 370 344 348 340 326 C336 306 316 302 304 316 Z" />
+
+  <!-- 4. Liver -->
+  <path data-id="liver" stroke-width="2" stroke-linejoin="round"
+    d="M204 426 C224 412 284 414 314 432 C310 454 274 472 228 486 C206 490 196 462 204 426 Z" />
+
+  <!-- 5. Stomach -->
+  <path data-id="stomach" stroke-width="2" stroke-linejoin="round"
+    d="M318 424 C348 418 386 436 388 468 C390 496 362 514 330 508 C306 502 296 484 310 468 C320 456 306 436 318 424 Z" />
+
+  <!-- 6. Spleen -->
+  <ellipse data-id="spleen" cx="394" cy="456" rx="16" ry="26" transform="rotate(-14 394 456)" stroke-width="2" />
+
+  <!-- 7. Pancreas -->
+  <path data-id="pancreas" stroke-width="2" stroke-linejoin="round"
+    d="M276 500 C304 494 344 498 368 514 C364 526 322 528 282 522 C268 518 266 504 276 500 Z" />
+
+  <!-- 8. Kidneys (paired group) -->
+  <g data-id="kidneys" stroke-width="2" stroke-linejoin="round">
+    <path d="M224 510 C206 512 200 546 216 560 C230 570 246 558 244 538 C242 522 238 510 224 510 Z" />
+    <path d="M376 510 C394 512 400 546 384 560 C370 570 354 558 356 538 C358 522 362 510 376 510 Z" />
+  </g>
+
+  <!-- 9. Large Intestine (frame around small intestine) -->
+  <path data-id="large_intestine" stroke-width="2" stroke-linejoin="round"
+    d="M214 574 C214 550 232 544 256 544 L344 544 C368 544 386 550 386 574 L386 664 C386 688 366 696 340 696 L312 696 L312 718 L288 718 L288 672 L354 672 L354 574 L246 574 L246 678 L214 678 Z" />
+
+  <!-- 10. Small Intestine -->
+  <rect data-id="small_intestine" x="256" y="586" width="88" height="76" rx="22" stroke-width="2" />
+</svg>

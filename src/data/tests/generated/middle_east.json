@@ -1,0 +1,125 @@
+{
+  "id": "middle_east",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "asia",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -44,
+        -27,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "BH",
+      "mapFeatureId": "048",
+      "flagCode": "bh",
+      "markerCoords": [
+        50.55,
+        26
+      ]
+    },
+    {
+      "id": "CY",
+      "mapFeatureId": "196",
+      "flagCode": "cy"
+    },
+    {
+      "id": "EG",
+      "mapFeatureId": "818",
+      "flagCode": "eg",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IR",
+      "mapFeatureId": "364",
+      "flagCode": "ir",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IQ",
+      "mapFeatureId": "368",
+      "flagCode": "iq",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IL",
+      "mapFeatureId": "376",
+      "flagCode": "il"
+    },
+    {
+      "id": "JO",
+      "mapFeatureId": "400",
+      "flagCode": "jo"
+    },
+    {
+      "id": "KW",
+      "mapFeatureId": "414",
+      "flagCode": "kw"
+    },
+    {
+      "id": "LB",
+      "mapFeatureId": "422",
+      "flagCode": "lb"
+    },
+    {
+      "id": "OM",
+      "mapFeatureId": "512",
+      "flagCode": "om",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "PS",
+      "mapFeatureId": "275",
+      "flagCode": "ps"
+    },
+    {
+      "id": "QA",
+      "mapFeatureId": "634",
+      "flagCode": "qa"
+    },
+    {
+      "id": "SA",
+      "mapFeatureId": "682",
+      "flagCode": "sa",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SY",
+      "mapFeatureId": "760",
+      "flagCode": "sy"
+    },
+    {
+      "id": "TR",
+      "mapFeatureId": "792",
+      "flagCode": "tr"
+    },
+    {
+      "id": "AE",
+      "mapFeatureId": "784",
+      "flagCode": "ae"
+    },
+    {
+      "id": "YE",
+      "mapFeatureId": "887",
+      "flagCode": "ye"
+    }
+  ]
+}

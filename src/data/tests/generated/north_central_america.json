@@ -1,0 +1,183 @@
+{
+  "id": "north_central_america",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "americas",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        95,
+        -35,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AG",
+      "mapFeatureId": "028",
+      "flagCode": "ag",
+      "markerCoords": [
+        -61.8,
+        17.05
+      ]
+    },
+    {
+      "id": "BS",
+      "mapFeatureId": "044",
+      "flagCode": "bs"
+    },
+    {
+      "id": "BZ",
+      "mapFeatureId": "084",
+      "flagCode": "bz",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BB",
+      "mapFeatureId": "052",
+      "flagCode": "bb",
+      "markerCoords": [
+        -59.5333,
+        13.1667
+      ]
+    },
+    {
+      "id": "CA",
+      "mapFeatureId": "124",
+      "flagCode": "ca"
+    },
+    {
+      "id": "CR",
+      "mapFeatureId": "188",
+      "flagCode": "cr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CU",
+      "mapFeatureId": "192",
+      "flagCode": "cu"
+    },
+    {
+      "id": "DM",
+      "mapFeatureId": "212",
+      "flagCode": "dm",
+      "markerCoords": [
+        -61.3333,
+        15.4167
+      ]
+    },
+    {
+      "id": "DO",
+      "mapFeatureId": "214",
+      "flagCode": "do",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "GD",
+      "mapFeatureId": "308",
+      "flagCode": "gd",
+      "markerCoords": [
+        -61.6667,
+        12.1167
+      ]
+    },
+    {
+      "id": "GT",
+      "mapFeatureId": "320",
+      "flagCode": "gt",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "HN",
+      "mapFeatureId": "340",
+      "flagCode": "hn"
+    },
+    {
+      "id": "HT",
+      "mapFeatureId": "332",
+      "flagCode": "ht",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "JM",
+      "mapFeatureId": "388",
+      "flagCode": "jm"
+    },
+    {
+      "id": "KN",
+      "mapFeatureId": "659",
+      "flagCode": "kn",
+      "markerCoords": [
+        -62.75,
+        17.3333
+      ]
+    },
+    {
+      "id": "LC",
+      "mapFeatureId": "662",
+      "flagCode": "lc",
+      "markerCoords": [
+        -60.9667,
+        13.8833
+      ]
+    },
+    {
+      "id": "MX",
+      "mapFeatureId": "484",
+      "flagCode": "mx",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "NI",
+      "mapFeatureId": "558",
+      "flagCode": "ni",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "PA",
+      "mapFeatureId": "591",
+      "flagCode": "pa"
+    },
+    {
+      "id": "SV",
+      "mapFeatureId": "222",
+      "flagCode": "sv",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "TT",
+      "mapFeatureId": "780",
+      "flagCode": "tt"
+    },
+    {
+      "id": "US",
+      "mapFeatureId": "840",
+      "flagCode": "us",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "VC",
+      "mapFeatureId": "670",
+      "flagCode": "vc",
+      "markerCoords": [
+        -61.2,
+        13.25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "g20",
+  "category": "world",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "g20",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-110m",
+    "objectName": "countries",
+    "projection": {
+      "type": "naturalEarth1"
+    }
+  },
+  "entities": [
+    {
+      "id": "AR",
+      "mapFeatureId": "032",
+      "flagCode": "ar",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "AU",
+      "mapFeatureId": "036",
+      "flagCode": "au"
+    },
+    {
+      "id": "BR",
+      "mapFeatureId": "076",
+      "flagCode": "br",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CA",
+      "mapFeatureId": "124",
+      "flagCode": "ca"
+    },
+    {
+      "id": "CN",
+      "mapFeatureId": "156",
+      "flagCode": "cn"
+    },
+    {
+      "id": "FR",
+      "mapFeatureId": "250",
+      "flagCode": "fr"
+    },
+    {
+      "id": "DE",
+      "mapFeatureId": "276",
+      "flagCode": "de"
+    },
+    {
+      "id": "IN",
+      "mapFeatureId": "356",
+      "flagCode": "in",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ID",
+      "mapFeatureId": "360",
+      "flagCode": "id"
+    },
+    {
+      "id": "IT",
+      "mapFeatureId": "380",
+      "flagCode": "it"
+    },
+    {
+      "id": "JP",
+      "mapFeatureId": "392",
+      "flagCode": "jp"
+    },
+    {
+      "id": "KR",
+      "mapFeatureId": "410",
+      "flagCode": "kr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MX",
+      "mapFeatureId": "484",
+      "flagCode": "mx",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "RU",
+      "mapFeatureId": "643",
+      "flagCode": "ru"
+    },
+    {
+      "id": "SA",
+      "mapFeatureId": "682",
+      "flagCode": "sa",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ZA",
+      "mapFeatureId": "710",
+      "flagCode": "za",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "TR",
+      "mapFeatureId": "792",
+      "flagCode": "tr"
+    },
+    {
+      "id": "GB",
+      "mapFeatureId": "826",
+      "flagCode": "gb",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "US",
+      "mapFeatureId": "840",
+      "flagCode": "us",
+      "hasComplexEmblem": true
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color var(--transition-base), color var(--transition-base);
+  }
+}
+
+/* Brand gradient utility driven by CSS tokens */
+.brand-amber-gradient {
+  background: linear-gradient(135deg, var(--brand-amber-deep) 0%, var(--brand-amber) 100%);
+}
+
+/* ==========================================================================
+   Map SVG Styles (Token-driven, zero hardcoded colors in JS/TS)
+   Hover changes only fill (subtle darken) so strokes never clip against siblings.
+   ========================================================================== */
+
+.map-canvas-container {
+  background-color: var(--map-water);
+  user-select: none;
+  touch-action: none;
+}
+
+.map-context-land {
+  fill: var(--map-land-context);
+  stroke: var(--map-land-context-stroke);
+  pointer-events: none;
+}
+
+.map-region,
+.map-region > * {
+  fill: var(--map-land);
+  stroke: var(--map-land-stroke);
+  transition: fill var(--transition-fast);
+}
+
+.map-region--interactive {
+  cursor: pointer;
+}
+
+.map-region--interactive:hover,
+.map-region--interactive:hover > * {
+  fill: var(--map-land-hover);
+}
+
+.map-region--target,
+.map-region--target > * {
+  fill: var(--map-target);
+  stroke: var(--map-target-stroke);
+}
+
+.map-region--correct,
+.map-region--correct > * {
+  fill: var(--map-correct);
+  stroke: var(--map-correct-stroke);
+}
+
+.map-region--retry2,
+.map-region--retry2 > * {
+  fill: var(--map-retry2);
+  stroke: var(--map-retry2-stroke);
+}
+
+.map-region--retry3,
+.map-region--retry3 > * {
+  fill: var(--map-retry3);
+  stroke: var(--map-retry3-stroke);
+}
+
+.map-region--wrong,
+.map-region--wrong > * {
+  fill: var(--map-wrong);
+  stroke: var(--map-wrong-stroke);
+}
+
+.map-region--reveal,
+.map-region--reveal > * {
+  fill: var(--map-reveal);
+  stroke: var(--map-reveal-stroke);
+  animation: map-pulse 1.1s ease-in-out infinite;
+}
+
+.map-region--flash-error,
+.map-region--flash-error > * {
+  fill: var(--map-flash-error) !important;
+}
+
+.map-marker {
+  fill: var(--map-marker-fill);
+  stroke: var(--map-marker-stroke);
+  transition: fill var(--transition-fast), r var(--transition-fast);
+}
+
+.map-marker--interactive {
+  cursor: pointer;
+}
+
+.map-marker--interactive:hover {
+  fill: var(--map-marker-hover);
+}
+
+.map-marker--target {
+  fill: var(--map-target);
+  stroke: var(--map-target-stroke);
+}
+
+.map-marker--correct {
+  fill: var(--map-correct);
+  stroke: var(--map-correct-stroke);
+}
+
+.map-marker--retry2 {
+  fill: var(--map-retry2);
+  stroke: var(--map-retry2-stroke);
+}
+
+.map-marker--retry3 {
+  fill: var(--map-retry3);
+  stroke: var(--map-retry3-stroke);
+}
+
+.map-marker--wrong {
+  fill: var(--map-wrong);
+  stroke: var(--map-wrong-stroke);
+}
+
+.map-marker--reveal {
+  fill: var(--map-reveal);
+  stroke: var(--map-reveal-stroke);
+  animation: map-pulse 1.1s ease-in-out infinite;
+}
+
+.map-marker--flash-error {
+  fill: var(--map-flash-error) !important;
+}
+
+@keyframes map-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes shake-subtle {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake-subtle 220ms ease-in-out;
+}
+
+@keyframes hint-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-hint-pop {
+  animation: hint-pop 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes page-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: page-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes card-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-enter {
+  animation: card-enter 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes question-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-question-enter {
+  animation: question-enter 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes slide-up {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slide-down {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+}
+
+.animate-slide-down {
+  animation: slide-down 200ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes tooltip-in {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, calc(-100% + 4px)) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -100%) scale(1);
+  }
+}
+
+.animate-tooltip-in {
+  animation: tooltip-in 160ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fade-in-only {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in-only 180ms ease-out both;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Respect user reduced-motion accessibility preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

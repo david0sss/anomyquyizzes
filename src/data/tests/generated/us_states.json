@@ -1,0 +1,224 @@
+{
+  "id": "us_states",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital"
+  ],
+  "previewIcon": "usa",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "us-states-10m",
+    "objectName": "states",
+    "projection": {
+      "type": "albersUsa"
+    }
+  },
+  "entities": [
+    {
+      "id": "US-AL",
+      "mapFeatureId": "01"
+    },
+    {
+      "id": "US-AK",
+      "mapFeatureId": "02"
+    },
+    {
+      "id": "US-AZ",
+      "mapFeatureId": "04"
+    },
+    {
+      "id": "US-AR",
+      "mapFeatureId": "05"
+    },
+    {
+      "id": "US-CA",
+      "mapFeatureId": "06"
+    },
+    {
+      "id": "US-CO",
+      "mapFeatureId": "08"
+    },
+    {
+      "id": "US-CT",
+      "mapFeatureId": "09"
+    },
+    {
+      "id": "US-DE",
+      "mapFeatureId": "10"
+    },
+    {
+      "id": "US-FL",
+      "mapFeatureId": "12"
+    },
+    {
+      "id": "US-GA",
+      "mapFeatureId": "13"
+    },
+    {
+      "id": "US-HI",
+      "mapFeatureId": "15"
+    },
+    {
+      "id": "US-ID",
+      "mapFeatureId": "16"
+    },
+    {
+      "id": "US-IL",
+      "mapFeatureId": "17"
+    },
+    {
+      "id": "US-IN",
+      "mapFeatureId": "18"
+    },
+    {
+      "id": "US-IA",
+      "mapFeatureId": "19"
+    },
+    {
+      "id": "US-KS",
+      "mapFeatureId": "20"
+    },
+    {
+      "id": "US-KY",
+      "mapFeatureId": "21"
+    },
+    {
+      "id": "US-LA",
+      "mapFeatureId": "22"
+    },
+    {
+      "id": "US-ME",
+      "mapFeatureId": "23"
+    },
+    {
+      "id": "US-MD",
+      "mapFeatureId": "24"
+    },
+    {
+      "id": "US-MA",
+      "mapFeatureId": "25"
+    },
+    {
+      "id": "US-MI",
+      "mapFeatureId": "26"
+    },
+    {
+      "id": "US-MN",
+      "mapFeatureId": "27"
+    },
+    {
+      "id": "US-MS",
+      "mapFeatureId": "28"
+    },
+    {
+      "id": "US-MO",
+      "mapFeatureId": "29"
+    },
+    {
+      "id": "US-MT",
+      "mapFeatureId": "30"
+    },
+    {
+      "id": "US-NE",
+      "mapFeatureId": "31"
+    },
+    {
+      "id": "US-NV",
+      "mapFeatureId": "32"
+    },
+    {
+      "id": "US-NH",
+      "mapFeatureId": "33"
+    },
+    {
+      "id": "US-NJ",
+      "mapFeatureId": "34"
+    },
+    {
+      "id": "US-NM",
+      "mapFeatureId": "35"
+    },
+    {
+      "id": "US-NY",
+      "mapFeatureId": "36"
+    },
+    {
+      "id": "US-NC",
+      "mapFeatureId": "37"
+    },
+    {
+      "id": "US-ND",
+      "mapFeatureId": "38"
+    },
+    {
+      "id": "US-OH",
+      "mapFeatureId": "39"
+    },
+    {
+      "id": "US-OK",
+      "mapFeatureId": "40"
+    },
+    {
+      "id": "US-OR",
+      "mapFeatureId": "41"
+    },
+    {
+      "id": "US-PA",
+      "mapFeatureId": "42"
+    },
+    {
+      "id": "US-RI",
+      "mapFeatureId": "44"
+    },
+    {
+      "id": "US-SC",
+      "mapFeatureId": "45"
+    },
+    {
+      "id": "US-SD",
+      "mapFeatureId": "46"
+    },
+    {
+      "id": "US-TN",
+      "mapFeatureId": "47"
+    },
+    {
+      "id": "US-TX",
+      "mapFeatureId": "48"
+    },
+    {
+      "id": "US-UT",
+      "mapFeatureId": "49"
+    },
+    {
+      "id": "US-VT",
+      "mapFeatureId": "50"
+    },
+    {
+      "id": "US-VA",
+      "mapFeatureId": "51"
+    },
+    {
+      "id": "US-WA",
+      "mapFeatureId": "53"
+    },
+    {
+      "id": "US-WV",
+      "mapFeatureId": "54"
+    },
+    {
+      "id": "US-WI",
+      "mapFeatureId": "55"
+    },
+    {
+      "id": "US-WY",
+      "mapFeatureId": "56"
+    }
+  ]
+}

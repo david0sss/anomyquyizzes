@@ -1,0 +1,181 @@
+{
+  "id": "eu",
+  "category": "europe",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "eu",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "europe-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -12,
+        -52,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AT",
+      "mapFeatureId": "040",
+      "flagCode": "at"
+    },
+    {
+      "id": "BE",
+      "mapFeatureId": "056",
+      "flagCode": "be"
+    },
+    {
+      "id": "BG",
+      "mapFeatureId": "100",
+      "flagCode": "bg"
+    },
+    {
+      "id": "HR",
+      "mapFeatureId": "191",
+      "flagCode": "hr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CY",
+      "mapFeatureId": "196",
+      "flagCode": "cy"
+    },
+    {
+      "id": "CZ",
+      "mapFeatureId": "203",
+      "flagCode": "cz"
+    },
+    {
+      "id": "DK",
+      "mapFeatureId": "208",
+      "flagCode": "dk"
+    },
+    {
+      "id": "EE",
+      "mapFeatureId": "233",
+      "flagCode": "ee"
+    },
+    {
+      "id": "FI",
+      "mapFeatureId": "246",
+      "flagCode": "fi"
+    },
+    {
+      "id": "FR",
+      "mapFeatureId": "250",
+      "flagCode": "fr"
+    },
+    {
+      "id": "DE",
+      "mapFeatureId": "276",
+      "flagCode": "de"
+    },
+    {
+      "id": "GR",
+      "mapFeatureId": "300",
+      "flagCode": "gr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "HU",
+      "mapFeatureId": "348",
+      "flagCode": "hu"
+    },
+    {
+      "id": "IE",
+      "mapFeatureId": "372",
+      "flagCode": "ie"
+    },
+    {
+      "id": "IT",
+      "mapFeatureId": "380",
+      "flagCode": "it"
+    },
+    {
+      "id": "LV",
+      "mapFeatureId": "428",
+      "flagCode": "lv"
+    },
+    {
+      "id": "LT",
+      "mapFeatureId": "440",
+      "flagCode": "lt"
+    },
+    {
+      "id": "LU",
+      "mapFeatureId": "442",
+      "flagCode": "lu",
+      "markerCoords": [
+        6.1667,
+        49.75
+      ]
+    },
+    {
+      "id": "MT",
+      "mapFeatureId": "470",
+      "flagCode": "mt",
+      "markerCoords": [
+        14.5833,
+        35.8333
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "NL",
+      "mapFeatureId": "528",
+      "flagCode": "nl"
+    },
+    {
+      "id": "PL",
+      "mapFeatureId": "616",
+      "flagCode": "pl"
+    },
+    {
+      "id": "PT",
+      "mapFeatureId": "620",
+      "flagCode": "pt",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "RO",
+      "mapFeatureId": "642",
+      "flagCode": "ro"
+    },
+    {
+      "id": "SK",
+      "mapFeatureId": "703",
+      "flagCode": "sk",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SI",
+      "mapFeatureId": "705",
+      "flagCode": "si",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ES",
+      "mapFeatureId": "724",
+      "flagCode": "es",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SE",
+      "mapFeatureId": "752",
+      "flagCode": "se"
+    }
+  ]
+}

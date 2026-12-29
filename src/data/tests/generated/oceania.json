@@ -1,0 +1,132 @@
+{
+  "id": "oceania",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "oceania",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "naturalEarth1",
+      "rotate": [
+        -160,
+        0,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AU",
+      "mapFeatureId": "036",
+      "flagCode": "au"
+    },
+    {
+      "id": "FJ",
+      "mapFeatureId": "242",
+      "flagCode": "fj",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "FM",
+      "mapFeatureId": "583",
+      "flagCode": "fm",
+      "markerCoords": [
+        158.25,
+        6.9167
+      ]
+    },
+    {
+      "id": "KI",
+      "mapFeatureId": "296",
+      "flagCode": "ki",
+      "markerCoords": [
+        173,
+        1.4167
+      ]
+    },
+    {
+      "id": "MH",
+      "mapFeatureId": "584",
+      "flagCode": "mh",
+      "markerCoords": [
+        168,
+        9
+      ]
+    },
+    {
+      "id": "NR",
+      "mapFeatureId": "520",
+      "flagCode": "nr",
+      "markerCoords": [
+        166.9167,
+        -0.5333
+      ]
+    },
+    {
+      "id": "NZ",
+      "mapFeatureId": "554",
+      "flagCode": "nz"
+    },
+    {
+      "id": "PW",
+      "mapFeatureId": "585",
+      "flagCode": "pw",
+      "markerCoords": [
+        134.5,
+        7.5
+      ]
+    },
+    {
+      "id": "PG",
+      "mapFeatureId": "598",
+      "flagCode": "pg",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SB",
+      "mapFeatureId": "090",
+      "flagCode": "sb"
+    },
+    {
+      "id": "TO",
+      "mapFeatureId": "776",
+      "flagCode": "to",
+      "markerCoords": [
+        -175,
+        -20
+      ]
+    },
+    {
+      "id": "TV",
+      "flagCode": "tv",
+      "markerCoords": [
+        178,
+        -8
+      ],
+      "markerOnly": true,
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "VU",
+      "mapFeatureId": "548",
+      "flagCode": "vu"
+    },
+    {
+      "id": "WS",
+      "mapFeatureId": "882",
+      "flagCode": "ws"
+    }
+  ]
+}

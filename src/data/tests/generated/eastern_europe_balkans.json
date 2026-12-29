@@ -1,0 +1,142 @@
+{
+  "id": "eastern_europe_balkans",
+  "category": "europe",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "europe",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "europe-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -24,
+        -48,
+        0
+      ],
+      "fitBounds": [
+        [
+          12,
+          35
+        ],
+        [
+          44,
+          62
+        ]
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AL",
+      "mapFeatureId": "008",
+      "flagCode": "al",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BA",
+      "mapFeatureId": "070",
+      "flagCode": "ba",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BG",
+      "mapFeatureId": "100",
+      "flagCode": "bg"
+    },
+    {
+      "id": "BY",
+      "mapFeatureId": "112",
+      "flagCode": "by",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CZ",
+      "mapFeatureId": "203",
+      "flagCode": "cz"
+    },
+    {
+      "id": "HR",
+      "mapFeatureId": "191",
+      "flagCode": "hr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "HU",
+      "mapFeatureId": "348",
+      "flagCode": "hu"
+    },
+    {
+      "id": "MD",
+      "mapFeatureId": "498",
+      "flagCode": "md",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ME",
+      "mapFeatureId": "499",
+      "flagCode": "me",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MK",
+      "mapFeatureId": "807",
+      "flagCode": "mk",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "PL",
+      "mapFeatureId": "616",
+      "flagCode": "pl"
+    },
+    {
+      "id": "RO",
+      "mapFeatureId": "642",
+      "flagCode": "ro"
+    },
+    {
+      "id": "RS",
+      "mapFeatureId": "688",
+      "flagCode": "rs",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "RU",
+      "mapFeatureId": "643",
+      "flagCode": "ru"
+    },
+    {
+      "id": "SI",
+      "mapFeatureId": "705",
+      "flagCode": "si",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SK",
+      "mapFeatureId": "703",
+      "flagCode": "sk",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "UA",
+      "mapFeatureId": "804",
+      "flagCode": "ua"
+    },
+    {
+      "id": "GR",
+      "mapFeatureId": "300",
+      "flagCode": "gr",
+      "hasComplexEmblem": true
+    }
+  ]
+}

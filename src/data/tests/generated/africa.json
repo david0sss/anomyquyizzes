@@ -1,0 +1,327 @@
+{
+  "id": "africa",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "africa",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -18,
+        -2,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AO",
+      "mapFeatureId": "024",
+      "flagCode": "ao",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BI",
+      "mapFeatureId": "108",
+      "flagCode": "bi"
+    },
+    {
+      "id": "BJ",
+      "mapFeatureId": "204",
+      "flagCode": "bj"
+    },
+    {
+      "id": "BF",
+      "mapFeatureId": "854",
+      "flagCode": "bf"
+    },
+    {
+      "id": "BW",
+      "mapFeatureId": "072",
+      "flagCode": "bw"
+    },
+    {
+      "id": "CF",
+      "mapFeatureId": "140",
+      "flagCode": "cf"
+    },
+    {
+      "id": "CI",
+      "mapFeatureId": "384",
+      "flagCode": "ci"
+    },
+    {
+      "id": "CM",
+      "mapFeatureId": "120",
+      "flagCode": "cm"
+    },
+    {
+      "id": "CD",
+      "mapFeatureId": "180",
+      "flagCode": "cd"
+    },
+    {
+      "id": "CG",
+      "mapFeatureId": "178",
+      "flagCode": "cg"
+    },
+    {
+      "id": "KM",
+      "mapFeatureId": "174",
+      "flagCode": "km",
+      "markerCoords": [
+        44.25,
+        -12.1667
+      ]
+    },
+    {
+      "id": "CV",
+      "mapFeatureId": "132",
+      "flagCode": "cv"
+    },
+    {
+      "id": "DJ",
+      "mapFeatureId": "262",
+      "flagCode": "dj"
+    },
+    {
+      "id": "DZ",
+      "mapFeatureId": "012",
+      "flagCode": "dz"
+    },
+    {
+      "id": "EG",
+      "mapFeatureId": "818",
+      "flagCode": "eg",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ER",
+      "mapFeatureId": "232",
+      "flagCode": "er",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ET",
+      "mapFeatureId": "231",
+      "flagCode": "et",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "GA",
+      "mapFeatureId": "266",
+      "flagCode": "ga"
+    },
+    {
+      "id": "GH",
+      "mapFeatureId": "288",
+      "flagCode": "gh"
+    },
+    {
+      "id": "GN",
+      "mapFeatureId": "324",
+      "flagCode": "gn"
+    },
+    {
+      "id": "GM",
+      "mapFeatureId": "270",
+      "flagCode": "gm"
+    },
+    {
+      "id": "GW",
+      "mapFeatureId": "624",
+      "flagCode": "gw"
+    },
+    {
+      "id": "GQ",
+      "mapFeatureId": "226",
+      "flagCode": "gq"
+    },
+    {
+      "id": "KE",
+      "mapFeatureId": "404",
+      "flagCode": "ke",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "LR",
+      "mapFeatureId": "430",
+      "flagCode": "lr"
+    },
+    {
+      "id": "LY",
+      "mapFeatureId": "434",
+      "flagCode": "ly"
+    },
+    {
+      "id": "LS",
+      "mapFeatureId": "426",
+      "flagCode": "ls"
+    },
+    {
+      "id": "MA",
+      "mapFeatureId": "504",
+      "flagCode": "ma"
+    },
+    {
+      "id": "MG",
+      "mapFeatureId": "450",
+      "flagCode": "mg"
+    },
+    {
+      "id": "ML",
+      "mapFeatureId": "466",
+      "flagCode": "ml"
+    },
+    {
+      "id": "MZ",
+      "mapFeatureId": "508",
+      "flagCode": "mz",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MR",
+      "mapFeatureId": "478",
+      "flagCode": "mr"
+    },
+    {
+      "id": "MU",
+      "mapFeatureId": "480",
+      "flagCode": "mu",
+      "markerCoords": [
+        57.55,
+        -20.2833
+      ]
+    },
+    {
+      "id": "MW",
+      "mapFeatureId": "454",
+      "flagCode": "mw"
+    },
+    {
+      "id": "NA",
+      "mapFeatureId": "516",
+      "flagCode": "na"
+    },
+    {
+      "id": "NE",
+      "mapFeatureId": "562",
+      "flagCode": "ne"
+    },
+    {
+      "id": "NG",
+      "mapFeatureId": "566",
+      "flagCode": "ng"
+    },
+    {
+      "id": "RW",
+      "mapFeatureId": "646",
+      "flagCode": "rw"
+    },
+    {
+      "id": "SD",
+      "mapFeatureId": "729",
+      "flagCode": "sd"
+    },
+    {
+      "id": "SN",
+      "mapFeatureId": "686",
+      "flagCode": "sn"
+    },
+    {
+      "id": "SL",
+      "mapFeatureId": "694",
+      "flagCode": "sl"
+    },
+    {
+      "id": "SO",
+      "mapFeatureId": "706",
+      "flagCode": "so"
+    },
+    {
+      "id": "SS",
+      "mapFeatureId": "728",
+      "flagCode": "ss"
+    },
+    {
+      "id": "ST",
+      "mapFeatureId": "678",
+      "flagCode": "st",
+      "markerCoords": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "SZ",
+      "mapFeatureId": "748",
+      "flagCode": "sz",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SC",
+      "mapFeatureId": "690",
+      "flagCode": "sc",
+      "markerCoords": [
+        55.6667,
+        -4.5833
+      ]
+    },
+    {
+      "id": "TD",
+      "mapFeatureId": "148",
+      "flagCode": "td"
+    },
+    {
+      "id": "TG",
+      "mapFeatureId": "768",
+      "flagCode": "tg"
+    },
+    {
+      "id": "TN",
+      "mapFeatureId": "788",
+      "flagCode": "tn"
+    },
+    {
+      "id": "TZ",
+      "mapFeatureId": "834",
+      "flagCode": "tz"
+    },
+    {
+      "id": "UG",
+      "mapFeatureId": "800",
+      "flagCode": "ug",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ZA",
+      "mapFeatureId": "710",
+      "flagCode": "za",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ZM",
+      "mapFeatureId": "894",
+      "flagCode": "zm"
+    },
+    {
+      "id": "ZW",
+      "mapFeatureId": "716",
+      "flagCode": "zw",
+      "hasComplexEmblem": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820">
+  <!-- Subtle body outline context -->
+  <g class="map-context-land" stroke-width="1.5" opacity="0.45">
+    <ellipse cx="300" cy="86" rx="52" ry="62" />
+    <rect x="210" y="182" width="180" height="236" rx="56" />
+  </g>
+
+  <!-- 1. Skull -->
+  <path data-id="skull" stroke-width="2" stroke-linejoin="round"
+    d="M300 32 C264 32 246 58 248 90 C250 112 264 126 272 134 L274 148 L326 148 L328 134 C336 126 350 112 352 90 C354 58 336 32 300 32 Z" />
+
+  <!-- 2. Spine -->
+  <rect data-id="spine" x="288" y="154" width="24" height="248" rx="10" stroke-width="2" />
+
+  <!-- 3. Clavicle -->
+  <g data-id="clavicle" stroke-width="2" stroke-linejoin="round">
+    <rect x="196" y="178" width="90" height="14" rx="7" transform="rotate(-6 241 185)" />
+    <rect x="314" y="178" width="90" height="14" rx="7" transform="rotate(6 359 185)" />
+  </g>
+
+  <!-- 4. Ribs -->
+  <g data-id="ribs" stroke-width="2" stroke-linejoin="round">
+    <path d="M286 206 C230 206 204 234 206 272 C208 308 236 332 284 334 L284 316 C250 314 228 296 226 270 C224 244 244 224 286 224 Z" />
+    <path d="M314 206 C370 206 396 234 394 272 C392 308 364 332 316 334 L316 316 C350 314 372 296 374 270 C376 244 356 224 314 224 Z" />
+  </g>
+
+  <!-- 5. Sternum -->
+  <rect data-id="sternum" x="286" y="198" width="28" height="106" rx="11" stroke-width="2" />
+
+  <!-- 6. Humerus (upper arms) -->
+  <g data-id="humerus" stroke-width="2">
+    <rect x="164" y="204" width="22" height="132" rx="11" transform="rotate(10 175 270)" />
+    <rect x="414" y="204" width="22" height="132" rx="11" transform="rotate(-10 425 270)" />
+  </g>
+
+  <!-- 7. Radius (outer forearm) -->
+  <g data-id="radius" stroke-width="2">
+    <rect x="128" y="344" width="14" height="118" rx="7" transform="rotate(12 135 403)" />
+    <rect x="458" y="344" width="14" height="118" rx="7" transform="rotate(-12 465 403)" />
+  </g>
+
+  <!-- 8. Ulna (inner forearm) -->
+  <g data-id="ulna" stroke-width="2">
+    <rect x="150" y="346" width="14" height="118" rx="7" transform="rotate(10 157 405)" />
+    <rect x="436" y="346" width="14" height="118" rx="7" transform="rotate(-10 443 405)" />
+  </g>
+
+  <!-- 9. Pelvis -->
+  <path data-id="pelvis" stroke-width="2" stroke-linejoin="round"
+    d="M220 398 C206 426 218 468 258 476 L300 456 L342 476 C382 468 394 426 380 398 C354 394 326 404 300 412 C274 404 246 394 220 398 Z" />
+
+  <!-- 10. Femur (thighs) -->
+  <g data-id="femur" stroke-width="2">
+    <rect x="234" y="474" width="26" height="158" rx="12" transform="rotate(4 247 553)" />
+    <rect x="340" y="474" width="26" height="158" rx="12" transform="rotate(-4 353 553)" />
+  </g>
+
+  <!-- 11. Tibia (shinbones) -->
+  <g data-id="tibia" stroke-width="2">
+    <rect x="242" y="644" width="20" height="142" rx="9" />
+    <rect x="338" y="644" width="20" height="142" rx="9" />
+  </g>
+
+  <!-- 12. Fibula (outer lower leg) -->
+  <g data-id="fibula" stroke-width="2">
+    <rect x="220" y="650" width="12" height="134" rx="6" />
+    <rect x="368" y="650" width="12" height="134" rx="6" />
+  </g>
+</svg>

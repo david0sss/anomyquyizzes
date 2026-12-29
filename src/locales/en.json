@@ -1,0 +1,2108 @@
+{
+  "ui": {
+    "appName": "AnomyQuizzes",
+    "appTagline": "Interactive map quizzes",
+    "theme": {
+      "switchToDark": "Dark theme",
+      "switchToLight": "Light theme"
+    },
+    "seo": {
+      "menuTitle": "AnomyQuizzes — Interactive Map & Geography Quizzes",
+      "menuDescription": "Play minimalist interactive map quizzes for Europe, the World, US States, capitals, and flag drawing.",
+      "lobbyTitle": "{{quiz}} — Interactive Map Quiz | AnomyQuizzes",
+      "lobbyDescription": "{{description}} Choose click, typing, memory blitz, or flag drawing mode.",
+      "playTitle": "Playing {{quiz}} | AnomyQuizzes",
+      "playDescription": "Interactive geography test: {{quiz}} on AnomyQuizzes.",
+      "resultsTitle": "Results: {{quiz}} | AnomyQuizzes",
+      "resultsDescription": "See your score and review mistakes for {{quiz}} on AnomyQuizzes."
+    },
+    "cookies": {
+      "title": "Cookies & preferences",
+      "description": "We use essential cookies to remember your theme, language, and quiz settings. With your permission, we also use anonymous analytics to improve the quizzes.",
+      "acceptAll": "Accept All",
+      "essentialOnly": "Essential Only"
+    },
+    "ads": {
+      "label": "Sponsored",
+      "placeholder": "Partner slot · AnomyQuizzes"
+    },
+    "auth": {
+      "signIn": "Sign In",
+      "signOut": "Sign Out",
+      "myStats": "My Stats",
+      "signInTitle": "Sign in to AnomyQuizzes",
+      "signInSubtitle": "Sync your favorites and best scores across devices.",
+      "continueWithGoogle": "Continue with Google",
+      "orDivider": "or",
+      "emailPlaceholder": "Enter your email...",
+      "sendMagicLink": "Send Magic Link",
+      "magicLinkSent": "Check your inbox! We sent a sign-in link to {{email}}.",
+      "notConfigured": "Supabase is not configured yet. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to .env (see SUPABASE_SETUP.md) to enable sign-in.",
+      "statsCompleted": "Quizzes",
+      "statsAvg": "Avg Score",
+      "noStatsYet": "Complete a quiz to see your best scores here."
+    },
+    "live": {
+      "badge": "Live Multiplayer",
+      "joinNav": "Join Game",
+      "playWithFriends": "Play with Friends (Live)",
+      "backToLobby": "Back to quiz lobby",
+      "hostSeoTitle": "Host Live Game: {{quiz}} | AnomyQuizzes",
+      "hostSeoDesc": "Create a Kahoot-style live geography quiz room and play with friends via PIN or QR code.",
+      "joinSeoTitle": "Join Live Quiz | AnomyQuizzes",
+      "joinSeoDesc": "Enter a 6-digit room PIN to join a live AnomyQuizzes multiplayer match.",
+      "hostTitle": "Host: {{quiz}}",
+      "hostSubtitle": "Create a live room and invite friends with a 6-digit PIN or QR code.",
+      "questionsLabel": "Number of questions",
+      "allQuestions": "All",
+      "timeLabel": "Time per question",
+      "createRoom": "Create Room",
+      "creatingRoom": "Creating room...",
+      "notConfigured": "Live Rooms require Supabase Realtime. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to .env (see SUPABASE_SETUP.md).",
+      "joinTitle": "Join a Live Game",
+      "joinSubtitle": "Enter the 6-digit PIN shown on the host's screen.",
+      "pinLabel": "Room PIN",
+      "nicknameLabel": "Your Nickname",
+      "nicknamePlaceholder": "e.g. Explorer",
+      "joinButton": "Join Room",
+      "joining": "Joining...",
+      "invalidPin": "Please enter a valid 6-digit PIN.",
+      "nicknameRequired": "Please enter a nickname.",
+      "roomFinished": "This game room has already ended.",
+      "roomPin": "Room PIN",
+      "copyJoinLink": "Copy Invite Link",
+      "playersJoined": "Players ({{count}})",
+      "waitingForPlayers": "Waiting for players to scan the QR code or enter the PIN...",
+      "startGame": "Start Game",
+      "youAreIn": "You're in!",
+      "waitingForHost": "Get ready — waiting for the host to start the game...",
+      "answeredCounter": "Answered: {{answered}} / {{total}}",
+      "showAnswer": "Reveal",
+      "waitingOthers": "Waiting for others...",
+      "correctAnswer": "Correct answer",
+      "yourRank": "Your rank: #{{rank}}",
+      "top5Title": "Leaderboard (Top 5)",
+      "nextQuestion": "Next Question",
+      "showPodium": "Show Final Podium",
+      "podiumTitle": "Final Podium",
+      "answerAccepted": "Answer accepted!",
+      "drawingSubmitted": "Drawing submitted! {{similarity}}% (+{{points}} pts)",
+      "hostDrawWaiting": "Players are drawing the flag of:"
+    },
+    "exitModal": {
+      "title": "Leave the game?",
+      "description": "Your current progress will be lost.",
+      "hostDescription": "You are the host — if you leave, this live room may close for all players.",
+      "cancel": "Cancel",
+      "confirm": "Leave"
+    },
+    "categories": {
+      "all": "All",
+      "europe": "Europe",
+      "world": "World",
+      "regions": "Regions",
+      "other": "Other"
+    },
+    "menu": {
+      "title": "Choose a quiz",
+      "subtitle": "Test your geography and map skills in a clean, distraction-free format.",
+      "questionsCount": "{{count}} items",
+      "comingSoon": "Coming soon",
+      "startQuiz": "Open quiz",
+      "emptyCategory": "No quizzes in this category yet.",
+      "searchPlaceholder": "Search quizzes...",
+      "noSearchResults": "No quizzes match your search.",
+      "sections": {
+        "favorites": "Favorites",
+        "recent": "Recently played",
+        "trending": "Trending",
+        "recommended": "Recommended for you",
+        "all": "All quizzes"
+      },
+      "trendingPeriod": {
+        "today": "Today",
+        "week": "This week"
+      },
+      "bestScore": "Best: {{score}}%",
+      "addFavorite": "Add to favorites",
+      "removeFavorite": "Remove from favorites"
+    },
+    "tests": {
+      "europe": {
+        "title": "Countries of Europe",
+        "description": "All 44 sovereign European nations, including microstates."
+      },
+      "eu": {
+        "title": "European Union (EU)",
+        "description": "All 27 member states of the European Union."
+      },
+      "eastern_europe_balkans": {
+        "title": "Balkans & Eastern Europe",
+        "description": "Countries across the Balkans, Central, and Eastern Europe."
+      },
+      "northern_western_europe": {
+        "title": "Northern & Western Europe",
+        "description": "Scandinavia, the Baltics, British Isles, and Western Europe."
+      },
+      "world": {
+        "title": "Countries of the World",
+        "description": "Every sovereign nation on Earth — the ultimate geography challenge."
+      },
+      "g20": {
+        "title": "G20 Nations",
+        "description": "The 19 major sovereign economies of the Group of Twenty."
+      },
+      "island_nations": {
+        "title": "Island Nations",
+        "description": "Sovereign countries located entirely on islands across the globe."
+      },
+      "microstates": {
+        "title": "Microstates of the World",
+        "description": "The smallest sovereign countries on Earth (area under 2,500 km²)."
+      },
+      "asia": {
+        "title": "Countries of Asia",
+        "description": "All sovereign nations of Earth’s largest continent."
+      },
+      "middle_east": {
+        "title": "Middle East",
+        "description": "Countries of Western Asia, the Arabian Peninsula, and Egypt."
+      },
+      "east_southeast_asia": {
+        "title": "East & Southeast Asia",
+        "description": "From Japan and Korea to Indonesia and Vietnam."
+      },
+      "africa": {
+        "title": "Countries of Africa",
+        "description": "All 54 sovereign nations across the African continent."
+      },
+      "north_central_america": {
+        "title": "North & Central America",
+        "description": "North America, Central America, and the Caribbean nations."
+      },
+      "south_america": {
+        "title": "South America",
+        "description": "All 12 sovereign countries of South America."
+      },
+      "oceania": {
+        "title": "Oceania & Australia",
+        "description": "Australia, New Zealand, and the Pacific island nations."
+      },
+      "post_soviet": {
+        "title": "Post-Soviet States",
+        "description": "All 15 independent nations of the former Soviet Union."
+      },
+      "us_states": {
+        "title": "US States",
+        "description": "All 50 states of the United States of America and their capitals."
+      }
+    },
+    "lobby": {
+      "backToMenu": "Back to quizzes",
+      "modeLabel": "Game mode",
+      "questionTypeLabel": "Prompt type",
+      "timerLabel": "Timer",
+      "timerOn": "On",
+      "timerOff": "Off",
+      "startButton": "Start",
+      "rulesTitle": "How to play",
+      "modes": {
+        "click": "Click on map",
+        "type_targeted": "Name highlighted",
+        "type_blitz": "Memory blitz",
+        "draw_flag": "Draw the flag"
+      },
+      "questionTypes": {
+        "name": "By name",
+        "capital": "By capital",
+        "flag": "By flag",
+        "coatOfArms": "By coat of arms"
+      },
+      "rules": {
+        "click": "Click the matching country on the map. You get 3 attempts per item: 1st try scores 100% (green), 2nd try scores 65% (yellow), 3rd try scores 35% (orange). After 3 misses, it turns red (0%) and pulses so you can memorize it.",
+        "type_targeted": "A random country is highlighted on the map. Type its name or capital into the input box (minor typos and common synonyms are accepted). Use Hint or Skip anytime.",
+        "type_blitz": "Start with a blank map and type any European countries (or capitals) in any order. Correct answers light up immediately on the map. Press Finish anytime to reveal what you missed.",
+        "draw_flag": "A random country is highlighted on the map — draw its flag on a 3:2 canvas using brush, flood fill, line, and rectangle tools. Check your drawing against the real flag for a similarity score."
+      }
+    },
+    "game": {
+      "findOnMap": "Find on the map:",
+      "findCapitalOnMap": "Find the country by capital:",
+      "findFlagOnMap": "Find the country by flag:",
+      "clickHighlighted": "Click the pulsing country to continue",
+      "typeNamePrompt": "Type the highlighted country's name",
+      "typeCapitalPrompt": "Type the highlighted country's capital",
+      "blitzNamePrompt": "Type any countries of Europe",
+      "blitzCapitalPrompt": "Type any European capitals",
+      "inputPlaceholderName": "e.g. France...",
+      "inputPlaceholderCapital": "e.g. Paris...",
+      "submit": "Submit",
+      "skip": "Skip",
+      "hint": "Hint",
+      "giveUp": "Finish",
+      "resetZoom": "Reset zoom",
+      "exit": "Exit",
+      "progress": "Progress",
+      "accuracy": "Accuracy",
+      "attemptsLeft": "Attempts left: {{count}}",
+      "wrongClickTooltip": "That's {{name}}",
+      "alreadyGuessed": "Already guessed!",
+      "skippedAnswer": "Answer: {{answer}}",
+      "hintText": "Starts with \"{{letter}}\" ({{length}} letters)",
+      "microstatesTip": "Microstates are shown as clickable circles",
+      "drawFlagPrompt": "Draw the flag of:",
+      "draw": {
+        "brush": "Brush",
+        "fill": "Fill",
+        "line": "Line",
+        "rect": "Rectangle",
+        "eraser": "Eraser",
+        "undo": "Undo",
+        "clear": "Clear",
+        "check": "Check",
+        "checking": "Comparing...",
+        "next": "Next",
+        "finish": "View results",
+        "yourDrawing": "Your drawing",
+        "originalFlag": "Original",
+        "similarity": "Similarity",
+        "complexEmblemNote": "Complex emblems can be drawn schematically"
+      }
+    },
+    "results": {
+      "title": "Quiz complete",
+      "accuracyLabel": "Accuracy",
+      "guessedLabel": "Guessed",
+      "timeLabel": "Time",
+      "mistakesTitle": "Review mistakes",
+      "noMistakes": "Flawless! Zero mistakes — pure cartographic mastery.",
+      "retry2Badge": "2nd try · 65%",
+      "retry3Badge": "3rd try · 35%",
+      "wrongBadge": "missed · 0%",
+      "drawScoreBadge": "similarity {{score}}%",
+      "playAgain": "Play again",
+      "backToMenu": "Back to quizzes",
+      "share": {
+        "button": "Share result",
+        "modalTitle": "Share your result",
+        "downloadPng": "Download PNG",
+        "copyText": "Copy text & link",
+        "copied": "Copied!",
+        "shareTelegram": "Telegram",
+        "shareX": "X (Twitter)",
+        "shareMessage": "I scored {{accuracy}}% on \"{{quiz}}\" ({{mode}}) in AnomyQuizzes! Can you beat my score?",
+        "generating": "Generating card..."
+      },
+      "feedback": {
+        "range0_25": [
+          "Looks like the globe was spinning a bit too fast today.",
+          "Columbus looked for India and found America — you're in historic company!",
+          "Your GPS app definitely deserves a raise for keeping you on track."
+        ],
+        "range26_50": [
+          "You'd make it across Europe, just maybe bring a paper map as backup.",
+          "Half of Europe conquered — now it's time to hunt down those tricky microstates!",
+          "Solid warm-up! A couple more rounds and those borders will feel like home."
+        ],
+        "range51_80": [
+          "Confident navigation! You definitely won't mix up Austria and Australia.",
+          "Strong run — just a few corners in the Balkans and Alps left to polish.",
+          "Nice work! Your high school geography teacher is nodding proudly."
+        ],
+        "range81_99": [
+          "So close to perfection! Was it Liechtenstein or San Marino that tripped you up?",
+          "Bravo! You could easily backpack across Europe with zero cell service.",
+          "Impressive accuracy — just a whisker away from a flawless sweep."
+        ],
+        "range100": [
+          "100%! Are you secretly a cartographer in disguise?",
+          "Flawless! Not even Vatican City or Monaco could hide from you.",
+          "Absolute perfection! Europe officially salutes you."
+        ]
+      }
+    }
+  },
+  "entities": {
+    "AL": {
+      "name": "Albania",
+      "capital": "Tirana",
+      "synonyms": []
+    },
+    "AD": {
+      "name": "Andorra",
+      "capital": "Andorra la Vella",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Andorra"
+      ]
+    },
+    "AT": {
+      "name": "Austria",
+      "capital": "Vienna",
+      "synonyms": []
+    },
+    "BY": {
+      "name": "Belarus",
+      "capital": "Minsk",
+      "synonyms": [
+        "Belorussia"
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "capital": "Brussels",
+      "synonyms": []
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "capital": "Sarajevo",
+      "synonyms": [
+        "Bosnia",
+        "BiH"
+      ]
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "capital": "Sofia",
+      "synonyms": []
+    },
+    "HR": {
+      "name": "Croatia",
+      "capital": "Zagreb",
+      "synonyms": []
+    },
+    "CZ": {
+      "name": "Czechia",
+      "capital": "Prague",
+      "synonyms": [
+        "Czech Republic"
+      ]
+    },
+    "DK": {
+      "name": "Denmark",
+      "capital": "Copenhagen",
+      "synonyms": []
+    },
+    "EE": {
+      "name": "Estonia",
+      "capital": "Tallinn",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Talin"
+      ]
+    },
+    "FI": {
+      "name": "Finland",
+      "capital": "Helsinki",
+      "synonyms": []
+    },
+    "FR": {
+      "name": "France",
+      "capital": "Paris",
+      "synonyms": []
+    },
+    "DE": {
+      "name": "Germany",
+      "capital": "Berlin",
+      "synonyms": []
+    },
+    "GR": {
+      "name": "Greece",
+      "capital": "Athens",
+      "synonyms": []
+    },
+    "HU": {
+      "name": "Hungary",
+      "capital": "Budapest",
+      "synonyms": []
+    },
+    "IS": {
+      "name": "Iceland",
+      "capital": "Reykjavik",
+      "synonyms": [
+        "Reykjavík"
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "capital": "Dublin",
+      "synonyms": [
+        "Republic of Ireland"
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "capital": "Rome",
+      "synonyms": []
+    },
+    "LV": {
+      "name": "Latvia",
+      "capital": "Riga",
+      "synonyms": []
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "capital": "Vaduz",
+      "synonyms": []
+    },
+    "LT": {
+      "name": "Lithuania",
+      "capital": "Vilnius",
+      "synonyms": []
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "capital": "Luxembourg",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Luxembourg City"
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "capital": "Valletta",
+      "synonyms": []
+    },
+    "MD": {
+      "name": "Moldova",
+      "capital": "Chisinau",
+      "synonyms": [
+        "Republic of Moldova"
+      ],
+      "capitalSynonyms": [
+        "Chișinău",
+        "Kishinev"
+      ]
+    },
+    "MC": {
+      "name": "Monaco",
+      "capital": "Monaco",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Monte Carlo",
+        "Monte-Carlo"
+      ]
+    },
+    "ME": {
+      "name": "Montenegro",
+      "capital": "Podgorica",
+      "synonyms": []
+    },
+    "NL": {
+      "name": "Netherlands",
+      "capital": "Amsterdam",
+      "synonyms": [
+        "Holland",
+        "The Netherlands"
+      ]
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "capital": "Skopje",
+      "synonyms": [
+        "Macedonia"
+      ]
+    },
+    "NO": {
+      "name": "Norway",
+      "capital": "Oslo",
+      "synonyms": []
+    },
+    "PL": {
+      "name": "Poland",
+      "capital": "Warsaw",
+      "synonyms": []
+    },
+    "PT": {
+      "name": "Portugal",
+      "capital": "Lisbon",
+      "synonyms": []
+    },
+    "RO": {
+      "name": "Romania",
+      "capital": "Bucharest",
+      "synonyms": []
+    },
+    "RU": {
+      "name": "Russia",
+      "capital": "Moscow",
+      "synonyms": [
+        "Russian Federation"
+      ]
+    },
+    "SM": {
+      "name": "San Marino",
+      "capital": "San Marino",
+      "synonyms": []
+    },
+    "RS": {
+      "name": "Serbia",
+      "capital": "Belgrade",
+      "synonyms": []
+    },
+    "SK": {
+      "name": "Slovakia",
+      "capital": "Bratislava",
+      "synonyms": []
+    },
+    "SI": {
+      "name": "Slovenia",
+      "capital": "Ljubljana",
+      "synonyms": []
+    },
+    "ES": {
+      "name": "Spain",
+      "capital": "Madrid",
+      "synonyms": []
+    },
+    "SE": {
+      "name": "Sweden",
+      "capital": "Stockholm",
+      "synonyms": []
+    },
+    "CH": {
+      "name": "Switzerland",
+      "capital": "Bern",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Berne"
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "capital": "Kyiv",
+      "synonyms": [],
+      "capitalSynonyms": [
+        "Kiev"
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "capital": "London",
+      "synonyms": [
+        "UK",
+        "Great Britain",
+        "Britain",
+        "England"
+      ]
+    },
+    "VA": {
+      "name": "Vatican City",
+      "capital": "Vatican City",
+      "synonyms": [
+        "Vatican",
+        "Holy See"
+      ],
+      "capitalSynonyms": [
+        "Vatican"
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "synonyms": [
+        "Kýpros",
+        "Kıbrıs",
+        "Republic of Cyprus"
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "synonyms": [
+        "Afġānistān"
+      ]
+    },
+    "AO": {
+      "name": "Angola",
+      "capital": "Luanda",
+      "synonyms": [
+        "República de Angola",
+        "ʁɛpublika de an'ɡɔla"
+      ]
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "synonyms": [
+        "UAE",
+        "Emirates"
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "capital": "Buenos Aires",
+      "synonyms": [
+        "Argentine Republic",
+        "República Argentina"
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "synonyms": [
+        "Hayastan",
+        "Republic of Armenia",
+        "Հայաստանի Հանրապետություն"
+      ]
+    },
+    "AG": {
+      "name": "Antigua and Barbuda",
+      "capital": "Saint John's",
+      "synonyms": []
+    },
+    "AU": {
+      "name": "Australia",
+      "capital": "Canberra",
+      "synonyms": []
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "synonyms": [
+        "Republic of Azerbaijan",
+        "Azərbaycan Respublikası"
+      ]
+    },
+    "BI": {
+      "name": "Burundi",
+      "capital": "Gitega",
+      "synonyms": [
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "République du Burundi"
+      ]
+    },
+    "BJ": {
+      "name": "Benin",
+      "capital": "Porto-Novo",
+      "synonyms": [
+        "Republic of Benin",
+        "République du Bénin"
+      ]
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "capital": "Ouagadougou",
+      "synonyms": []
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "synonyms": [
+        "People's Republic of Bangladesh",
+        "Gônôprôjatôntri Bangladesh"
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "synonyms": [
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn"
+      ]
+    },
+    "BS": {
+      "name": "Bahamas",
+      "capital": "Nassau",
+      "synonyms": [
+        "Commonwealth of the Bahamas"
+      ]
+    },
+    "BZ": {
+      "name": "Belize",
+      "capital": "Belmopan",
+      "synonyms": []
+    },
+    "BO": {
+      "name": "Bolivia",
+      "capital": "Sucre",
+      "synonyms": [
+        "Buliwya",
+        "Wuliwya",
+        "Bolivia, Plurinational State of"
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "capital": "Brasília",
+      "synonyms": [
+        "Brasil",
+        "Federative Republic of Brazil",
+        "República Federativa do Brasil"
+      ]
+    },
+    "BB": {
+      "name": "Barbados",
+      "capital": "Bridgetown",
+      "synonyms": []
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "synonyms": [
+        "Brunei Darussalam",
+        "Nation of Brunei",
+        "the Abode of Peace"
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "synonyms": [
+        "Kingdom of Bhutan"
+      ]
+    },
+    "BW": {
+      "name": "Botswana",
+      "capital": "Gaborone",
+      "synonyms": [
+        "Republic of Botswana",
+        "Lefatshe la Botswana"
+      ]
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "capital": "Bangui",
+      "synonyms": [
+        "République centrafricaine"
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "capital": "Ottawa",
+      "synonyms": []
+    },
+    "CL": {
+      "name": "Chile",
+      "capital": "Santiago",
+      "synonyms": [
+        "Republic of Chile",
+        "República de Chile"
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "capital": "Beijing",
+      "synonyms": [
+        "Zhōngguó",
+        "Zhongguo",
+        "Zhonghua"
+      ]
+    },
+    "CI": {
+      "name": "Ivory Coast",
+      "capital": "Yamoussoukro",
+      "synonyms": [
+        "Côte d'Ivoire",
+        "Cote d'Ivoire",
+        "Republic of Côte d'Ivoire"
+      ]
+    },
+    "CM": {
+      "name": "Cameroon",
+      "capital": "Yaoundé",
+      "synonyms": [
+        "Republic of Cameroon",
+        "République du Cameroun"
+      ]
+    },
+    "CD": {
+      "name": "DR Congo",
+      "capital": "Kinshasa",
+      "synonyms": [
+        "Congo-Kinshasa",
+        "Democratic Republic of Congo",
+        "DRC"
+      ]
+    },
+    "CG": {
+      "name": "Republic of the Congo",
+      "capital": "Brazzaville",
+      "synonyms": [
+        "Congo",
+        "Congo-Brazzaville"
+      ]
+    },
+    "CO": {
+      "name": "Colombia",
+      "capital": "Bogotá",
+      "synonyms": [
+        "Republic of Colombia",
+        "República de Colombia"
+      ]
+    },
+    "KM": {
+      "name": "Comoros",
+      "capital": "Moroni",
+      "synonyms": [
+        "Union of the Comoros",
+        "Union des Comores",
+        "Udzima wa Komori"
+      ]
+    },
+    "CV": {
+      "name": "Cape Verde",
+      "capital": "Praia",
+      "synonyms": [
+        "Republic of Cabo Verde",
+        "República de Cabo Verde"
+      ]
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "capital": "San José",
+      "synonyms": [
+        "Republic of Costa Rica",
+        "República de Costa Rica"
+      ]
+    },
+    "CU": {
+      "name": "Cuba",
+      "capital": "Havana",
+      "synonyms": [
+        "Republic of Cuba",
+        "República de Cuba"
+      ]
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "capital": "Djibouti",
+      "synonyms": [
+        "Jabuuti",
+        "Gabuuti",
+        "Republic of Djibouti"
+      ]
+    },
+    "DM": {
+      "name": "Dominica",
+      "capital": "Roseau",
+      "synonyms": [
+        "Dominique",
+        "Wai‘tu kubuli",
+        "Commonwealth of Dominica"
+      ]
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "capital": "Santo Domingo",
+      "synonyms": []
+    },
+    "DZ": {
+      "name": "Algeria",
+      "capital": "Algiers",
+      "synonyms": [
+        "Dzayer",
+        "Algérie"
+      ]
+    },
+    "EC": {
+      "name": "Ecuador",
+      "capital": "Quito",
+      "synonyms": [
+        "Republic of Ecuador",
+        "República del Ecuador"
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "capital": "Cairo",
+      "synonyms": [
+        "Arab Republic of Egypt"
+      ]
+    },
+    "ER": {
+      "name": "Eritrea",
+      "capital": "Asmara",
+      "synonyms": [
+        "State of Eritrea",
+        "ሃገረ ኤርትራ",
+        "Dawlat Iritriyá"
+      ]
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "capital": "Addis Ababa",
+      "synonyms": [
+        "ʾĪtyōṗṗyā",
+        "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+      ]
+    },
+    "FJ": {
+      "name": "Fiji",
+      "capital": "Suva",
+      "synonyms": [
+        "Viti",
+        "Republic of Fiji",
+        "Matanitu ko Viti"
+      ]
+    },
+    "FM": {
+      "name": "Micronesia",
+      "capital": "Palikir",
+      "synonyms": [
+        "Federated States of Micronesia",
+        "Micronesia, Federated States of"
+      ]
+    },
+    "GA": {
+      "name": "Gabon",
+      "capital": "Libreville",
+      "synonyms": [
+        "Gabonese Republic",
+        "République Gabonaise"
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "synonyms": [
+        "Sakartvelo"
+      ]
+    },
+    "GH": {
+      "name": "Ghana",
+      "capital": "Accra",
+      "synonyms": []
+    },
+    "GN": {
+      "name": "Guinea",
+      "capital": "Conakry",
+      "synonyms": [
+        "Republic of Guinea",
+        "République de Guinée"
+      ]
+    },
+    "GM": {
+      "name": "Gambia",
+      "capital": "Banjul",
+      "synonyms": [
+        "Republic of the Gambia"
+      ]
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "capital": "Bissau",
+      "synonyms": [
+        "Republic of Guinea-Bissau",
+        "República da Guiné-Bissau"
+      ]
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "capital": "Malabo",
+      "synonyms": [
+        "Republic of Equatorial Guinea",
+        "República de Guinea Ecuatorial",
+        "República da Guiné Equatorial"
+      ]
+    },
+    "GD": {
+      "name": "Grenada",
+      "capital": "St. George's",
+      "synonyms": []
+    },
+    "GT": {
+      "name": "Guatemala",
+      "capital": "Guatemala City",
+      "synonyms": []
+    },
+    "GY": {
+      "name": "Guyana",
+      "capital": "Georgetown",
+      "synonyms": [
+        "Co-operative Republic of Guyana"
+      ]
+    },
+    "HN": {
+      "name": "Honduras",
+      "capital": "Tegucigalpa",
+      "synonyms": [
+        "Republic of Honduras",
+        "República de Honduras"
+      ]
+    },
+    "HT": {
+      "name": "Haiti",
+      "capital": "Port-au-Prince",
+      "synonyms": [
+        "Republic of Haiti",
+        "République d'Haïti",
+        "Repiblik Ayiti"
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "synonyms": [
+        "Republic of Indonesia",
+        "Republik Indonesia"
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "synonyms": [
+        "Bhārat",
+        "Republic of India",
+        "Bharat Ganrajya"
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "synonyms": [
+        "Islamic Republic of Iran",
+        "Iran, Islamic Republic of",
+        "Jomhuri-ye Eslāmi-ye Irān"
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "synonyms": [
+        "Republic of Iraq",
+        "Jumhūriyyat al-‘Irāq"
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "synonyms": [
+        "State of Israel",
+        "Medīnat Yisrā'el"
+      ]
+    },
+    "JM": {
+      "name": "Jamaica",
+      "capital": "Kingston",
+      "synonyms": []
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "synonyms": [
+        "Hashemite Kingdom of Jordan"
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "capital": "Tokyo",
+      "synonyms": [
+        "Nippon",
+        "Nihon"
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "synonyms": [
+        "Qazaqstan",
+        "Казахстан",
+        "Republic of Kazakhstan"
+      ]
+    },
+    "KE": {
+      "name": "Kenya",
+      "capital": "Nairobi",
+      "synonyms": [
+        "Republic of Kenya",
+        "Jamhuri ya Kenya"
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "synonyms": [
+        "Киргизия",
+        "Kyrgyz Republic",
+        "Кыргыз Республикасы"
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "capital": "Phnom Penh",
+      "synonyms": [
+        "Kingdom of Cambodia"
+      ]
+    },
+    "KI": {
+      "name": "Kiribati",
+      "capital": "South Tarawa",
+      "synonyms": [
+        "Republic of Kiribati",
+        "Ribaberiki Kiribati"
+      ]
+    },
+    "KN": {
+      "name": "Saint Kitts and Nevis",
+      "capital": "Basseterre",
+      "synonyms": []
+    },
+    "KR": {
+      "name": "South Korea",
+      "capital": "Seoul",
+      "synonyms": [
+        "Korea, Republic of",
+        "Republic of Korea",
+        "남조선"
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "synonyms": [
+        "State of Kuwait",
+        "Dawlat al-Kuwait"
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "synonyms": [
+        "Lao"
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "synonyms": [
+        "Lebanese Republic",
+        "Al-Jumhūrīyah Al-Libnānīyah"
+      ]
+    },
+    "LR": {
+      "name": "Liberia",
+      "capital": "Monrovia",
+      "synonyms": [
+        "Republic of Liberia"
+      ]
+    },
+    "LY": {
+      "name": "Libya",
+      "capital": "Tripoli",
+      "synonyms": [
+        "State of Libya",
+        "Dawlat Libya"
+      ]
+    },
+    "LC": {
+      "name": "Saint Lucia",
+      "capital": "Castries",
+      "synonyms": []
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Colombo",
+      "synonyms": [
+        "ilaṅkai"
+      ]
+    },
+    "LS": {
+      "name": "Lesotho",
+      "capital": "Maseru",
+      "synonyms": [
+        "Kingdom of Lesotho",
+        "Muso oa Lesotho"
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "capital": "Rabat",
+      "synonyms": [
+        "Kingdom of Morocco",
+        "Al-Mamlakah al-Maġribiyah"
+      ]
+    },
+    "MG": {
+      "name": "Madagascar",
+      "capital": "Antananarivo",
+      "synonyms": [
+        "Republic of Madagascar",
+        "Repoblikan'i Madagasikara",
+        "République de Madagascar"
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Malé",
+      "synonyms": [
+        "Maldive Islands",
+        "Republic of the Maldives",
+        "Dhivehi Raajjeyge Jumhooriyya"
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "capital": "Mexico City",
+      "synonyms": [
+        "Mexicanos",
+        "United Mexican States",
+        "Estados Unidos Mexicanos"
+      ]
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "capital": "Majuro",
+      "synonyms": [
+        "Aolepān Aorōkin M̧ajeļ"
+      ]
+    },
+    "ML": {
+      "name": "Mali",
+      "capital": "Bamako",
+      "synonyms": [
+        "Republic of Mali",
+        "République du Mali"
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "synonyms": [
+        "Burma"
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "capital": "Ulan Bator",
+      "synonyms": []
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "capital": "Maputo",
+      "synonyms": [
+        "Republic of Mozambique",
+        "República de Moçambique"
+      ]
+    },
+    "MR": {
+      "name": "Mauritania",
+      "capital": "Nouakchott",
+      "synonyms": [
+        "Islamic Republic of Mauritania"
+      ]
+    },
+    "MU": {
+      "name": "Mauritius",
+      "capital": "Port Louis",
+      "synonyms": [
+        "Republic of Mauritius",
+        "République de Maurice"
+      ]
+    },
+    "MW": {
+      "name": "Malawi",
+      "capital": "Lilongwe",
+      "synonyms": [
+        "Republic of Malawi"
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "synonyms": []
+    },
+    "NA": {
+      "name": "Namibia",
+      "capital": "Windhoek",
+      "synonyms": [
+        "Namibië",
+        "Republic of Namibia"
+      ]
+    },
+    "NE": {
+      "name": "Niger",
+      "capital": "Niamey",
+      "synonyms": [
+        "Nijar"
+      ]
+    },
+    "NG": {
+      "name": "Nigeria",
+      "capital": "Abuja",
+      "synonyms": [
+        "Nijeriya",
+        "Naíjíríà",
+        "Federal Republic of Nigeria"
+      ]
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "capital": "Managua",
+      "synonyms": [
+        "Republic of Nicaragua",
+        "República de Nicaragua"
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "synonyms": [
+        "Loktāntrik Ganatantra Nepāl"
+      ]
+    },
+    "NR": {
+      "name": "Nauru",
+      "capital": "Yaren",
+      "synonyms": [
+        "Naoero",
+        "Pleasant Island",
+        "Republic of Nauru"
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "capital": "Wellington",
+      "synonyms": [
+        "Aotearoa"
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "synonyms": [
+        "Sultanate of Oman",
+        "Salṭanat ʻUmān"
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "synonyms": [
+        "Pākistān",
+        "Islamic Republic of Pakistan",
+        "Islāmī Jumhūriya'eh Pākistān"
+      ]
+    },
+    "PA": {
+      "name": "Panama",
+      "capital": "Panama City",
+      "synonyms": [
+        "Republic of Panama",
+        "República de Panamá"
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "capital": "Lima",
+      "synonyms": [
+        "Republic of Peru",
+        "República del Perú"
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "capital": "Manila",
+      "synonyms": [
+        "Republic of the Philippines",
+        "Repúblika ng Pilipinas"
+      ]
+    },
+    "PW": {
+      "name": "Palau",
+      "capital": "Ngerulmud",
+      "synonyms": [
+        "Republic of Palau",
+        "Beluu er a Belau"
+      ]
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "capital": "Port Moresby",
+      "synonyms": []
+    },
+    "KP": {
+      "name": "North Korea",
+      "capital": "Pyongyang",
+      "synonyms": [
+        "DPRK",
+        "조선민주주의인민공화국",
+        "북조선"
+      ]
+    },
+    "PY": {
+      "name": "Paraguay",
+      "capital": "Asunción",
+      "synonyms": [
+        "Republic of Paraguay",
+        "República del Paraguay",
+        "Tetã Paraguái"
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "synonyms": [
+        "State of Qatar",
+        "Dawlat Qaṭar"
+      ]
+    },
+    "RW": {
+      "name": "Rwanda",
+      "capital": "Kigali",
+      "synonyms": [
+        "Republic of Rwanda",
+        "Repubulika y'u Rwanda",
+        "République du Rwanda"
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "synonyms": [
+        "Saudi",
+        "Kingdom of Saudi Arabia"
+      ]
+    },
+    "SD": {
+      "name": "Sudan",
+      "capital": "Khartoum",
+      "synonyms": [
+        "Republic of the Sudan",
+        "Jumhūrīyat as-Sūdān"
+      ]
+    },
+    "SN": {
+      "name": "Senegal",
+      "capital": "Dakar",
+      "synonyms": [
+        "Republic of Senegal",
+        "République du Sénégal"
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "synonyms": [
+        "Singapura",
+        "Republik Singapura",
+        "新加坡共和国"
+      ]
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "capital": "Honiara",
+      "synonyms": []
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "capital": "Freetown",
+      "synonyms": [
+        "Republic of Sierra Leone"
+      ]
+    },
+    "SV": {
+      "name": "El Salvador",
+      "capital": "San Salvador",
+      "synonyms": [
+        "Republic of El Salvador",
+        "República de El Salvador"
+      ]
+    },
+    "SO": {
+      "name": "Somalia",
+      "capital": "Mogadishu",
+      "synonyms": [
+        "aṣ-Ṣūmāl",
+        "Federal Republic of Somalia"
+      ]
+    },
+    "SS": {
+      "name": "South Sudan",
+      "capital": "Juba",
+      "synonyms": []
+    },
+    "ST": {
+      "name": "São Tomé and Príncipe",
+      "capital": "São Tomé",
+      "synonyms": [
+        "Sao Tome and Principe"
+      ]
+    },
+    "SR": {
+      "name": "Suriname",
+      "capital": "Paramaribo",
+      "synonyms": [
+        "Sarnam",
+        "Sranangron",
+        "Republic of Suriname"
+      ]
+    },
+    "SZ": {
+      "name": "Eswatini",
+      "capital": "Lobamba",
+      "synonyms": [
+        "Swaziland",
+        "weSwatini",
+        "Swatini"
+      ]
+    },
+    "SC": {
+      "name": "Seychelles",
+      "capital": "Victoria",
+      "synonyms": [
+        "Republic of Seychelles",
+        "Repiblik Sesel",
+        "République des Seychelles"
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damascus",
+      "synonyms": [
+        "Syrian Arab Republic"
+      ]
+    },
+    "TD": {
+      "name": "Chad",
+      "capital": "N'Djamena",
+      "synonyms": [
+        "Tchad",
+        "Republic of Chad",
+        "République du Tchad"
+      ]
+    },
+    "TG": {
+      "name": "Togo",
+      "capital": "Lomé",
+      "synonyms": [
+        "Togolese",
+        "Togolese Republic",
+        "République Togolaise"
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "synonyms": [
+        "Prathet",
+        "Thai",
+        "Kingdom of Thailand"
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "synonyms": [
+        "Toçikiston",
+        "Republic of Tajikistan",
+        "Ҷумҳурии Тоҷикистон"
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "synonyms": []
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "synonyms": [
+        "East Timor",
+        "Timor",
+        "Timór Lorosa'e"
+      ]
+    },
+    "TO": {
+      "name": "Tonga",
+      "capital": "Nuku'alofa",
+      "synonyms": []
+    },
+    "TT": {
+      "name": "Trinidad and Tobago",
+      "capital": "Port of Spain",
+      "synonyms": [
+        "Republic of Trinidad and Tobago"
+      ]
+    },
+    "TN": {
+      "name": "Tunisia",
+      "capital": "Tunis",
+      "synonyms": [
+        "Republic of Tunisia",
+        "al-Jumhūriyyah at-Tūnisiyyah"
+      ]
+    },
+    "TR": {
+      "name": "Türkiye",
+      "capital": "Ankara",
+      "synonyms": [
+        "Turkiye",
+        "Republic of Turkey",
+        "Türkiye Cumhuriyeti"
+      ]
+    },
+    "TV": {
+      "name": "Tuvalu",
+      "capital": "Funafuti",
+      "synonyms": []
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "capital": "Dodoma",
+      "synonyms": [
+        "Tanzania, United Republic of",
+        "United Republic of Tanzania",
+        "Jamhuri ya Muungano wa Tanzania"
+      ]
+    },
+    "UG": {
+      "name": "Uganda",
+      "capital": "Kampala",
+      "synonyms": [
+        "Republic of Uganda",
+        "Jamhuri ya Uganda"
+      ]
+    },
+    "UY": {
+      "name": "Uruguay",
+      "capital": "Montevideo",
+      "synonyms": [
+        "Oriental Republic of Uruguay",
+        "República Oriental del Uruguay"
+      ]
+    },
+    "US": {
+      "name": "United States",
+      "capital": "Washington D.C.",
+      "synonyms": [
+        "USA",
+        "United States of America"
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "synonyms": [
+        "Republic of Uzbekistan",
+        "O‘zbekiston Respublikasi",
+        "Ўзбекистон Республикаси"
+      ]
+    },
+    "VC": {
+      "name": "Saint Vincent and the Grenadines",
+      "capital": "Kingstown",
+      "synonyms": []
+    },
+    "VE": {
+      "name": "Venezuela",
+      "capital": "Caracas",
+      "synonyms": []
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "synonyms": [
+        "Socialist Republic of Vietnam",
+        "Viet Nam"
+      ]
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "capital": "Port Vila",
+      "synonyms": [
+        "Republic of Vanuatu",
+        "Ripablik blong Vanuatu",
+        "République de Vanuatu"
+      ]
+    },
+    "WS": {
+      "name": "Samoa",
+      "capital": "Apia",
+      "synonyms": [
+        "Independent State of Samoa"
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sana'a",
+      "synonyms": [
+        "Yemeni Republic",
+        "al-Jumhūriyyah al-Yamaniyyah"
+      ]
+    },
+    "ZA": {
+      "name": "South Africa",
+      "capital": "Pretoria",
+      "synonyms": [
+        "RSA",
+        "Suid-Afrika",
+        "Republic of South Africa"
+      ]
+    },
+    "ZM": {
+      "name": "Zambia",
+      "capital": "Lusaka",
+      "synonyms": [
+        "Republic of Zambia"
+      ]
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "capital": "Harare",
+      "synonyms": [
+        "Republic of Zimbabwe"
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "Ramallah",
+      "synonyms": [
+        "Palestine, State of",
+        "State of Palestine",
+        "Dawlat Filasṭin"
+      ]
+    },
+    "US-AL": {
+      "name": "Alabama",
+      "capital": "Montgomery",
+      "synonyms": [
+        "AL"
+      ]
+    },
+    "US-AK": {
+      "name": "Alaska",
+      "capital": "Juneau",
+      "synonyms": [
+        "AK"
+      ]
+    },
+    "US-AZ": {
+      "name": "Arizona",
+      "capital": "Phoenix",
+      "synonyms": [
+        "AZ"
+      ]
+    },
+    "US-AR": {
+      "name": "Arkansas",
+      "capital": "Little Rock",
+      "synonyms": [
+        "AR"
+      ]
+    },
+    "US-CA": {
+      "name": "California",
+      "capital": "Sacramento",
+      "synonyms": [
+        "CA"
+      ]
+    },
+    "US-CO": {
+      "name": "Colorado",
+      "capital": "Denver",
+      "synonyms": [
+        "CO"
+      ]
+    },
+    "US-CT": {
+      "name": "Connecticut",
+      "capital": "Hartford",
+      "synonyms": [
+        "CT"
+      ]
+    },
+    "US-DE": {
+      "name": "Delaware",
+      "capital": "Dover",
+      "synonyms": [
+        "DE"
+      ]
+    },
+    "US-FL": {
+      "name": "Florida",
+      "capital": "Tallahassee",
+      "synonyms": [
+        "FL"
+      ]
+    },
+    "US-GA": {
+      "name": "Georgia",
+      "capital": "Atlanta",
+      "synonyms": [
+        "GA"
+      ]
+    },
+    "US-HI": {
+      "name": "Hawaii",
+      "capital": "Honolulu",
+      "synonyms": [
+        "HI"
+      ]
+    },
+    "US-ID": {
+      "name": "Idaho",
+      "capital": "Boise",
+      "synonyms": [
+        "ID"
+      ]
+    },
+    "US-IL": {
+      "name": "Illinois",
+      "capital": "Springfield",
+      "synonyms": [
+        "IL"
+      ]
+    },
+    "US-IN": {
+      "name": "Indiana",
+      "capital": "Indianapolis",
+      "synonyms": [
+        "IN"
+      ]
+    },
+    "US-IA": {
+      "name": "Iowa",
+      "capital": "Des Moines",
+      "synonyms": [
+        "IA"
+      ]
+    },
+    "US-KS": {
+      "name": "Kansas",
+      "capital": "Topeka",
+      "synonyms": [
+        "KS"
+      ]
+    },
+    "US-KY": {
+      "name": "Kentucky",
+      "capital": "Frankfort",
+      "synonyms": [
+        "KY"
+      ]
+    },
+    "US-LA": {
+      "name": "Louisiana",
+      "capital": "Baton Rouge",
+      "synonyms": [
+        "LA"
+      ]
+    },
+    "US-ME": {
+      "name": "Maine",
+      "capital": "Augusta",
+      "synonyms": [
+        "ME"
+      ]
+    },
+    "US-MD": {
+      "name": "Maryland",
+      "capital": "Annapolis",
+      "synonyms": [
+        "MD"
+      ]
+    },
+    "US-MA": {
+      "name": "Massachusetts",
+      "capital": "Boston",
+      "synonyms": [
+        "MA"
+      ]
+    },
+    "US-MI": {
+      "name": "Michigan",
+      "capital": "Lansing",
+      "synonyms": [
+        "MI"
+      ]
+    },
+    "US-MN": {
+      "name": "Minnesota",
+      "capital": "Saint Paul",
+      "synonyms": [
+        "MN"
+      ]
+    },
+    "US-MS": {
+      "name": "Mississippi",
+      "capital": "Jackson",
+      "synonyms": [
+        "MS"
+      ]
+    },
+    "US-MO": {
+      "name": "Missouri",
+      "capital": "Jefferson City",
+      "synonyms": [
+        "MO"
+      ]
+    },
+    "US-MT": {
+      "name": "Montana",
+      "capital": "Helena",
+      "synonyms": [
+        "MT"
+      ]
+    },
+    "US-NE": {
+      "name": "Nebraska",
+      "capital": "Lincoln",
+      "synonyms": [
+        "NE"
+      ]
+    },
+    "US-NV": {
+      "name": "Nevada",
+      "capital": "Carson City",
+      "synonyms": [
+        "NV"
+      ]
+    },
+    "US-NH": {
+      "name": "New Hampshire",
+      "capital": "Concord",
+      "synonyms": [
+        "NH"
+      ]
+    },
+    "US-NJ": {
+      "name": "New Jersey",
+      "capital": "Trenton",
+      "synonyms": [
+        "NJ"
+      ]
+    },
+    "US-NM": {
+      "name": "New Mexico",
+      "capital": "Santa Fe",
+      "synonyms": [
+        "NM"
+      ]
+    },
+    "US-NY": {
+      "name": "New York",
+      "capital": "Albany",
+      "synonyms": [
+        "NY"
+      ]
+    },
+    "US-NC": {
+      "name": "North Carolina",
+      "capital": "Raleigh",
+      "synonyms": [
+        "NC"
+      ]
+    },
+    "US-ND": {
+      "name": "North Dakota",
+      "capital": "Bismarck",
+      "synonyms": [
+        "ND"
+      ]
+    },
+    "US-OH": {
+      "name": "Ohio",
+      "capital": "Columbus",
+      "synonyms": [
+        "OH"
+      ]
+    },
+    "US-OK": {
+      "name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "synonyms": [
+        "OK"
+      ]
+    },
+    "US-OR": {
+      "name": "Oregon",
+      "capital": "Salem",
+      "synonyms": [
+        "OR"
+      ]
+    },
+    "US-PA": {
+      "name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "synonyms": [
+        "PA"
+      ]
+    },
+    "US-RI": {
+      "name": "Rhode Island",
+      "capital": "Providence",
+      "synonyms": [
+        "RI"
+      ]
+    },
+    "US-SC": {
+      "name": "South Carolina",
+      "capital": "Columbia",
+      "synonyms": [
+        "SC"
+      ]
+    },
+    "US-SD": {
+      "name": "South Dakota",
+      "capital": "Pierre",
+      "synonyms": [
+        "SD"
+      ]
+    },
+    "US-TN": {
+      "name": "Tennessee",
+      "capital": "Nashville",
+      "synonyms": [
+        "TN"
+      ]
+    },
+    "US-TX": {
+      "name": "Texas",
+      "capital": "Austin",
+      "synonyms": [
+        "TX"
+      ]
+    },
+    "US-UT": {
+      "name": "Utah",
+      "capital": "Salt Lake City",
+      "synonyms": [
+        "UT"
+      ]
+    },
+    "US-VT": {
+      "name": "Vermont",
+      "capital": "Montpelier",
+      "synonyms": [
+        "VT"
+      ]
+    },
+    "US-VA": {
+      "name": "Virginia",
+      "capital": "Richmond",
+      "synonyms": [
+        "VA"
+      ]
+    },
+    "US-WA": {
+      "name": "Washington",
+      "capital": "Olympia",
+      "synonyms": [
+        "WA"
+      ]
+    },
+    "US-WV": {
+      "name": "West Virginia",
+      "capital": "Charleston",
+      "synonyms": [
+        "WV"
+      ]
+    },
+    "US-WI": {
+      "name": "Wisconsin",
+      "capital": "Madison",
+      "synonyms": [
+        "WI"
+      ]
+    },
+    "US-WY": {
+      "name": "Wyoming",
+      "capital": "Cheyenne",
+      "synonyms": [
+        "WY"
+      ]
+    }
+  }
+}

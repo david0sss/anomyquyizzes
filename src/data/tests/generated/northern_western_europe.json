@@ -1,0 +1,140 @@
+{
+  "id": "northern_western_europe",
+  "category": "europe",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "europe",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "europe-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -10,
+        -56,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AT",
+      "mapFeatureId": "040",
+      "flagCode": "at"
+    },
+    {
+      "id": "BE",
+      "mapFeatureId": "056",
+      "flagCode": "be"
+    },
+    {
+      "id": "CH",
+      "mapFeatureId": "756",
+      "flagCode": "ch"
+    },
+    {
+      "id": "DE",
+      "mapFeatureId": "276",
+      "flagCode": "de"
+    },
+    {
+      "id": "DK",
+      "mapFeatureId": "208",
+      "flagCode": "dk"
+    },
+    {
+      "id": "EE",
+      "mapFeatureId": "233",
+      "flagCode": "ee"
+    },
+    {
+      "id": "FI",
+      "mapFeatureId": "246",
+      "flagCode": "fi"
+    },
+    {
+      "id": "FR",
+      "mapFeatureId": "250",
+      "flagCode": "fr"
+    },
+    {
+      "id": "GB",
+      "mapFeatureId": "826",
+      "flagCode": "gb",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IE",
+      "mapFeatureId": "372",
+      "flagCode": "ie"
+    },
+    {
+      "id": "IS",
+      "mapFeatureId": "352",
+      "flagCode": "is"
+    },
+    {
+      "id": "LI",
+      "mapFeatureId": "438",
+      "flagCode": "li",
+      "markerCoords": [
+        9.5333,
+        47.2667
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "LT",
+      "mapFeatureId": "440",
+      "flagCode": "lt"
+    },
+    {
+      "id": "LU",
+      "mapFeatureId": "442",
+      "flagCode": "lu",
+      "markerCoords": [
+        6.1667,
+        49.75
+      ]
+    },
+    {
+      "id": "LV",
+      "mapFeatureId": "428",
+      "flagCode": "lv"
+    },
+    {
+      "id": "MC",
+      "mapFeatureId": "492",
+      "flagCode": "mc",
+      "markerCoords": [
+        7.4,
+        43.7333
+      ]
+    },
+    {
+      "id": "NL",
+      "mapFeatureId": "528",
+      "flagCode": "nl"
+    },
+    {
+      "id": "NO",
+      "mapFeatureId": "578",
+      "flagCode": "no"
+    },
+    {
+      "id": "SE",
+      "mapFeatureId": "752",
+      "flagCode": "se"
+    }
+  ]
+}

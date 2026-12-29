@@ -1,0 +1,218 @@
+/* ==========================================================================
+   DESIGN TOKENS — Single source of truth for UI & Map styling.
+   Refined Pastel Palette + Warm Espresso Dark Mode + Muted Anomy Amber.
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Brand Amber Core Tokens (Muted, refined ochre/amber) */
+  --brand-amber-deep: #4A2811;
+  --brand-amber: #C27D38;
+  --brand-amber-light: #E2CFAF;
+
+  /* App Surfaces (Light — warm alabaster) */
+  --color-bg: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: rgba(255, 253, 250, 0.94);
+  --color-surface-muted: #F2EDE6;
+  --color-border: #E5DED4;
+  --color-border-strong: #D3C9BC;
+
+  /* Text (Light) */
+  --color-text-primary: #211C18;
+  --color-text-secondary: #5E554D;
+  --color-text-muted: #8E847A;
+  --color-text-inverse: #FFFFFF;
+
+  /* Brand / Primary Accent (Muted Amber) */
+  --color-accent: #C27D38;
+  --color-accent-hover: #AD6C2B;
+  --color-accent-deep: #4A2811;
+  --color-accent-soft: #E2CFAF;
+  --color-accent-soft-bg: rgba(226, 207, 175, 0.34);
+  --color-accent-border: rgba(194, 125, 56, 0.32);
+
+  /* Semantic Status Colors — Pastel & Refined (Light) */
+  --color-success: #79A88B;
+  --color-success-soft: #EEF5F0;
+  --color-success-text: #3D6B50;
+
+  --color-warning: #D4B86A;
+  --color-warning-soft: #FAF5E6;
+  --color-warning-text: #8A6D29;
+
+  --color-orange: #D18E63;
+  --color-orange-soft: #FAF0E8;
+  --color-orange-text: #9A552C;
+
+  --color-danger: #CC7A7A;
+  --color-danger-soft: #FAEEEE;
+  --color-danger-text: #964444;
+
+  /* Map Palette — Light (Soft warm borders, pastel fills) */
+  --map-water: #F1EEE9;
+  --map-land-context: #E7E2DA;
+  --map-land-context-stroke: #DCD6CC;
+  --map-land: #FFFFFF;
+  --map-land-stroke: #D6CFC4;
+  --map-land-hover: #EDE5D8;
+
+  /* Map Status Fills — Light (Pastel sage / sand / terracotta / dusty coral) */
+  --map-target: #C27D38;
+  --map-target-stroke: #965D23;
+  --map-correct: #8FB89E;
+  --map-correct-stroke: #759E84;
+  --map-retry2: #E4CA86;
+  --map-retry2-stroke: #C9AF6B;
+  --map-retry3: #DCA07A;
+  --map-retry3-stroke: #BF8560;
+  --map-wrong: #D68C8C;
+  --map-wrong-stroke: #BA7272;
+  --map-reveal: #D47E87;
+  --map-reveal-stroke: #B5626B;
+  --map-flash-error: #E5A8A8;
+
+  /* Microstate Marker Styling — Light */
+  --map-marker-fill: #FFFFFF;
+  --map-marker-stroke: #8A7F73;
+  --map-marker-hover: #EDE5D8;
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(33, 28, 24, 0.05);
+  --shadow-md: 0 4px 16px -2px rgba(33, 28, 24, 0.08), 0 2px 6px -2px rgba(33, 28, 24, 0.04);
+  --shadow-lg: 0 12px 32px -4px rgba(33, 28, 24, 0.13), 0 4px 12px -2px rgba(33, 28, 24, 0.06);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ==========================================================================
+   DARK THEME — Deep Warm Espresso Black + Pastel Muted Amber & Map Fills
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-bg: #100D0B;
+  --color-surface: #1A1512;
+  --color-surface-elevated: rgba(29, 23, 19, 0.94);
+  --color-surface-muted: #231D19;
+  --color-border: #322A24;
+  --color-border-strong: #453A32;
+
+  --color-text-primary: #EFECE6;
+  --color-text-secondary: #B8AEA2;
+  --color-text-muted: #82786E;
+  --color-text-inverse: #FFFFFF;
+
+  --color-accent: #C27D38;
+  --color-accent-hover: #CF8C48;
+  --color-accent-deep: #4A2811;
+  --color-accent-soft: #DFC7A3;
+  --color-accent-soft-bg: rgba(194, 125, 56, 0.14);
+  --color-accent-border: rgba(223, 199, 163, 0.24);
+
+  /* Semantic Status Colors — Pastel & Calm (Dark) */
+  --color-success: #6D9B80;
+  --color-success-soft: rgba(109, 155, 128, 0.16);
+  --color-success-text: #A3CCB3;
+
+  --color-warning: #C4A962;
+  --color-warning-soft: rgba(196, 169, 98, 0.16);
+  --color-warning-text: #E2CE94;
+
+  --color-orange: #C2825A;
+  --color-orange-soft: rgba(194, 130, 90, 0.17);
+  --color-orange-text: #E3AE8B;
+
+  --color-danger: #B86B6B;
+  --color-danger-soft: rgba(184, 107, 107, 0.18);
+  --color-danger-text: #DFA2A2;
+
+  /* Map Palette — Dark (Warm espresso, soft borders, subtle darken on hover) */
+  --map-water: #0E0B09;
+  --map-land-context: #191411;
+  --map-land-context-stroke: #241D18;
+  --map-land: #2B241F;
+  --map-land-stroke: #3D342D;
+  --map-land-hover: #1E1915;
+
+  /* Map Status Fills — Dark (Muted dusty sage / sand / terracotta / coral) */
+  --map-target: #B87333;
+  --map-target-stroke: #D9B88F;
+  --map-correct: #567F67;
+  --map-correct-stroke: #426350;
+  --map-retry2: #A69054;
+  --map-retry2-stroke: #867441;
+  --map-retry3: #A66B48;
+  --map-retry3-stroke: #855336;
+  --map-wrong: #9C5858;
+  --map-wrong-stroke: #7D4444;
+  --map-reveal: #A85B64;
+  --map-reveal-stroke: #D4949C;
+  --map-flash-error: #8C4A4A;
+
+  --map-marker-fill: #352C26;
+  --map-marker-stroke: #9E9082;
+  --map-marker-hover: #1E1915;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 20px -2px rgba(0, 0, 0, 0.52), 0 2px 6px -2px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 14px 36px -4px rgba(0, 0, 0, 0.65), 0 4px 12px -2px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-deep: var(--color-accent-deep);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-accent-soft-bg: var(--color-accent-soft-bg);
+  --color-accent-border: var(--color-accent-border);
+
+  --color-success: var(--color-success);
+  --color-success-soft: var(--color-success-soft);
+  --color-success-text: var(--color-success-text);
+
+  --color-warning: var(--color-warning);
+  --color-warning-soft: var(--color-warning-soft);
+  --color-warning-text: var(--color-warning-text);
+
+  --color-orange: var(--color-orange);
+  --color-orange-soft: var(--color-orange-soft);
+  --color-orange-text: var(--color-orange-text);
+
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+  --color-danger-text: var(--color-danger-text);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-pill: var(--radius-pill);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}

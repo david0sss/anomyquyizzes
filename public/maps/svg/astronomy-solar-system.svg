@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-45 0 1060 540">
+  <!-- Subtle orbital reference arcs (non-interactive context) -->
+  <g fill="none" stroke="var(--map-land-context-stroke)" stroke-width="1.5" stroke-dasharray="4 6" pointer-events="none">
+    <circle cx="80" cy="270" r="115" />
+    <circle cx="80" cy="270" r="175" />
+    <circle cx="80" cy="270" r="245" />
+    <circle cx="80" cy="270" r="315" />
+    <circle cx="80" cy="270" r="460" />
+    <circle cx="80" cy="270" r="590" />
+    <circle cx="80" cy="270" r="705" />
+    <circle cx="80" cy="270" r="805" />
+  </g>
+
+  <!-- 1. Sun -->
+  <circle data-id="sun" cx="62" cy="270" r="96" stroke-width="2.5" />
+
+  <!-- 2. Mercury -->
+  <circle data-id="mercury" cx="195" cy="270" r="14" stroke-width="2" />
+
+  <!-- 3. Venus -->
+  <circle data-id="venus" cx="255" cy="270" r="22" stroke-width="2" />
+
+  <!-- 4. Earth -->
+  <circle data-id="earth" cx="325" cy="270" r="24" stroke-width="2" />
+
+  <!-- 5. Mars -->
+  <circle data-id="mars" cx="395" cy="270" r="18" stroke-width="2" />
+
+  <!-- 6. Asteroid Belt (clickable band between Mars & Jupiter) -->
+  <path data-id="asteroid_belt" stroke-width="2"
+    d="M442 74 C470 198 470 342 442 466 L468 466 C496 342 496 198 468 74 Z" />
+
+  <!-- 7. Jupiter -->
+  <circle data-id="jupiter" cx="546" cy="270" r="52" stroke-width="2.5" />
+
+  <!-- 8. Saturn (planet + tilted ring) -->
+  <g data-id="saturn" stroke-width="2">
+    <ellipse cx="672" cy="270" rx="68" ry="18" transform="rotate(-18 672 270)" />
+    <circle cx="672" cy="270" r="38" />
+  </g>
+
+  <!-- 9. Uranus -->
+  <circle data-id="uranus" cx="786" cy="270" r="28" stroke-width="2" />
+
+  <!-- 10. Neptune -->
+  <circle data-id="neptune" cx="878" cy="270" r="27" stroke-width="2" />
+
+  <!-- 11. Kuiper Belt / Pluto -->
+  <g data-id="kuiper_belt" stroke-width="2">
+    <path d="M936 60 C962 192 962 348 936 480 L962 480 C988 348 988 192 962 60 Z" />
+    <circle cx="952" cy="270" r="12" />
+  </g>
+</svg>

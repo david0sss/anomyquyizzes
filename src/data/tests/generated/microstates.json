@@ -1,0 +1,275 @@
+{
+  "id": "microstates",
+  "category": "world",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "microstates",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "naturalEarth1"
+    }
+  },
+  "entities": [
+    {
+      "id": "AD",
+      "mapFeatureId": "020",
+      "flagCode": "ad",
+      "markerCoords": [
+        1.5,
+        42.5
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "AG",
+      "mapFeatureId": "028",
+      "flagCode": "ag",
+      "markerCoords": [
+        -61.8,
+        17.05
+      ]
+    },
+    {
+      "id": "BH",
+      "mapFeatureId": "048",
+      "flagCode": "bh",
+      "markerCoords": [
+        50.55,
+        26
+      ]
+    },
+    {
+      "id": "BB",
+      "mapFeatureId": "052",
+      "flagCode": "bb",
+      "markerCoords": [
+        -59.5333,
+        13.1667
+      ]
+    },
+    {
+      "id": "KM",
+      "mapFeatureId": "174",
+      "flagCode": "km",
+      "markerCoords": [
+        44.25,
+        -12.1667
+      ]
+    },
+    {
+      "id": "DM",
+      "mapFeatureId": "212",
+      "flagCode": "dm",
+      "markerCoords": [
+        -61.3333,
+        15.4167
+      ]
+    },
+    {
+      "id": "FM",
+      "mapFeatureId": "583",
+      "flagCode": "fm",
+      "markerCoords": [
+        158.25,
+        6.9167
+      ]
+    },
+    {
+      "id": "GD",
+      "mapFeatureId": "308",
+      "flagCode": "gd",
+      "markerCoords": [
+        -61.6667,
+        12.1167
+      ]
+    },
+    {
+      "id": "KI",
+      "mapFeatureId": "296",
+      "flagCode": "ki",
+      "markerCoords": [
+        173,
+        1.4167
+      ]
+    },
+    {
+      "id": "KN",
+      "mapFeatureId": "659",
+      "flagCode": "kn",
+      "markerCoords": [
+        -62.75,
+        17.3333
+      ]
+    },
+    {
+      "id": "LC",
+      "mapFeatureId": "662",
+      "flagCode": "lc",
+      "markerCoords": [
+        -60.9667,
+        13.8833
+      ]
+    },
+    {
+      "id": "LI",
+      "mapFeatureId": "438",
+      "flagCode": "li",
+      "markerCoords": [
+        9.5333,
+        47.2667
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MC",
+      "mapFeatureId": "492",
+      "flagCode": "mc",
+      "markerCoords": [
+        7.4,
+        43.7333
+      ]
+    },
+    {
+      "id": "MV",
+      "mapFeatureId": "462",
+      "flagCode": "mv",
+      "markerCoords": [
+        73,
+        3.25
+      ]
+    },
+    {
+      "id": "MH",
+      "mapFeatureId": "584",
+      "flagCode": "mh",
+      "markerCoords": [
+        168,
+        9
+      ]
+    },
+    {
+      "id": "MT",
+      "mapFeatureId": "470",
+      "flagCode": "mt",
+      "markerCoords": [
+        14.5833,
+        35.8333
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MU",
+      "mapFeatureId": "480",
+      "flagCode": "mu",
+      "markerCoords": [
+        57.55,
+        -20.2833
+      ]
+    },
+    {
+      "id": "NR",
+      "mapFeatureId": "520",
+      "flagCode": "nr",
+      "markerCoords": [
+        166.9167,
+        -0.5333
+      ]
+    },
+    {
+      "id": "PW",
+      "mapFeatureId": "585",
+      "flagCode": "pw",
+      "markerCoords": [
+        134.5,
+        7.5
+      ]
+    },
+    {
+      "id": "SG",
+      "mapFeatureId": "702",
+      "flagCode": "sg",
+      "markerCoords": [
+        103.8,
+        1.3667
+      ]
+    },
+    {
+      "id": "SM",
+      "mapFeatureId": "674",
+      "flagCode": "sm",
+      "markerCoords": [
+        12.4167,
+        43.7667
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "ST",
+      "mapFeatureId": "678",
+      "flagCode": "st",
+      "markerCoords": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "SC",
+      "mapFeatureId": "690",
+      "flagCode": "sc",
+      "markerCoords": [
+        55.6667,
+        -4.5833
+      ]
+    },
+    {
+      "id": "TO",
+      "mapFeatureId": "776",
+      "flagCode": "to",
+      "markerCoords": [
+        -175,
+        -20
+      ]
+    },
+    {
+      "id": "TV",
+      "flagCode": "tv",
+      "markerCoords": [
+        178,
+        -8
+      ],
+      "markerOnly": true,
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "VA",
+      "mapFeatureId": "336",
+      "flagCode": "va",
+      "markerCoords": [
+        12.45,
+        41.9
+      ],
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "VC",
+      "mapFeatureId": "670",
+      "flagCode": "vc",
+      "markerCoords": [
+        -61.2,
+        13.25
+      ]
+    }
+  ]
+}

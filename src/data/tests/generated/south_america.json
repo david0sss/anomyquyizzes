@@ -1,0 +1,98 @@
+{
+  "id": "south_america",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "americas",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        60,
+        22,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AR",
+      "mapFeatureId": "032",
+      "flagCode": "ar",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BO",
+      "mapFeatureId": "068",
+      "flagCode": "bo",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "BR",
+      "mapFeatureId": "076",
+      "flagCode": "br",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CL",
+      "mapFeatureId": "152",
+      "flagCode": "cl"
+    },
+    {
+      "id": "CO",
+      "mapFeatureId": "170",
+      "flagCode": "co"
+    },
+    {
+      "id": "EC",
+      "mapFeatureId": "218",
+      "flagCode": "ec",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "GY",
+      "mapFeatureId": "328",
+      "flagCode": "gy"
+    },
+    {
+      "id": "PE",
+      "mapFeatureId": "604",
+      "flagCode": "pe",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "PY",
+      "mapFeatureId": "600",
+      "flagCode": "py",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SR",
+      "mapFeatureId": "740",
+      "flagCode": "sr"
+    },
+    {
+      "id": "UY",
+      "mapFeatureId": "858",
+      "flagCode": "uy",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "VE",
+      "mapFeatureId": "862",
+      "flagCode": "ve"
+    }
+  ]
+}

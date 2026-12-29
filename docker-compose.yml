@@ -1,0 +1,79 @@
+# AnomyQuizzes — hardened production stack (nginx + optional Cloudflare Tunnel).
+# Build-time public config is read from .env (VITE_*). Tunnel token: TUNNEL_TOKEN in .env.
+#
+#   docker compose up -d --build                      # web only (reverse-proxy to web:8080 yourself)
+#   docker compose --profile tunnel up -d --build     # web + Cloudflare Tunnel
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY:-}
+        VITE_TURNSTILE_SITE_KEY: ${VITE_TURNSTILE_SITE_KEY:-}
+        VITE_WEB3FORMS_KEY: ${VITE_WEB3FORMS_KEY:-}
+    image: anomyquizzes-web:latest
+    container_name: anomyquizzes-web
+    restart: unless-stopped
+    user: "101:101"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+      - /var/run
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 128
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
+    # No `ports:` on purpose — the container is only reachable inside the internal network.
+    expose:
+      - "8080"
+    networks:
+      - backend
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  cloudflared:
+    profiles: ["tunnel"]
+    image: cloudflare/cloudflared:latest
+    container_name: anomyquizzes-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?set TUNNEL_TOKEN in .env}
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: 128M
+    depends_on:
+      web:
+        condition: service_healthy
+    networks:
+      - backend
+      - edge
+
+networks:
+  # Internal-only: no outbound internet, no published ports. `web` lives only here.
+  backend:
+    driver: bridge
+    internal: true
+  # Egress for cloudflared only (outbound connection to Cloudflare).
+  edge:
+    driver: bridge

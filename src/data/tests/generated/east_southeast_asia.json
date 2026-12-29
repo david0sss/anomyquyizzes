@@ -1,0 +1,117 @@
+{
+  "id": "east_southeast_asia",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "asia",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -112,
+        -18,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "BN",
+      "mapFeatureId": "096",
+      "flagCode": "bn"
+    },
+    {
+      "id": "CN",
+      "mapFeatureId": "156",
+      "flagCode": "cn"
+    },
+    {
+      "id": "ID",
+      "mapFeatureId": "360",
+      "flagCode": "id"
+    },
+    {
+      "id": "JP",
+      "mapFeatureId": "392",
+      "flagCode": "jp"
+    },
+    {
+      "id": "KH",
+      "mapFeatureId": "116",
+      "flagCode": "kh",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KR",
+      "mapFeatureId": "410",
+      "flagCode": "kr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "LA",
+      "mapFeatureId": "418",
+      "flagCode": "la"
+    },
+    {
+      "id": "MM",
+      "mapFeatureId": "104",
+      "flagCode": "mm"
+    },
+    {
+      "id": "MN",
+      "mapFeatureId": "496",
+      "flagCode": "mn"
+    },
+    {
+      "id": "MY",
+      "mapFeatureId": "458",
+      "flagCode": "my"
+    },
+    {
+      "id": "PH",
+      "mapFeatureId": "608",
+      "flagCode": "ph"
+    },
+    {
+      "id": "KP",
+      "mapFeatureId": "408",
+      "flagCode": "kp"
+    },
+    {
+      "id": "SG",
+      "mapFeatureId": "702",
+      "flagCode": "sg",
+      "markerCoords": [
+        103.8,
+        1.3667
+      ]
+    },
+    {
+      "id": "TH",
+      "mapFeatureId": "764",
+      "flagCode": "th"
+    },
+    {
+      "id": "TL",
+      "mapFeatureId": "626",
+      "flagCode": "tl"
+    },
+    {
+      "id": "VN",
+      "mapFeatureId": "704",
+      "flagCode": "vn"
+    }
+  ]
+}

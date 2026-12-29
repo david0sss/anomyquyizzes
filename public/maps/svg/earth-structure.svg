@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640">
+  <!-- Concentric Atmospheric Layers (top half, outside-in for clean clicking) -->
+  <!-- 9. Exosphere -->
+  <path data-id="exosphere" stroke-width="2"
+    d="M64 380 A336 336 0 0 1 736 380 L682 380 A282 282 0 0 0 118 380 Z" />
+
+  <!-- 8. Thermosphere -->
+  <path data-id="thermosphere" stroke-width="2"
+    d="M118 380 A282 282 0 0 1 682 380 L632 380 A232 232 0 0 0 168 380 Z" />
+
+  <!-- 7. Mesosphere -->
+  <path data-id="mesosphere" stroke-width="2"
+    d="M168 380 A232 232 0 0 1 632 380 L586 380 A186 186 0 0 0 214 380 Z" />
+
+  <!-- 6. Stratosphere -->
+  <path data-id="stratosphere" stroke-width="2"
+    d="M214 380 A186 186 0 0 1 586 380 L544 380 A144 144 0 0 0 256 380 Z" />
+
+  <!-- 5. Troposphere -->
+  <path data-id="troposphere" stroke-width="2"
+    d="M256 380 A144 144 0 0 1 544 380 L506 380 A106 106 0 0 0 294 380 Z" />
+
+  <!-- Concentric Earth Interior Layers (bottom half cross-section) -->
+  <!-- 4. Crust -->
+  <path data-id="crust" stroke-width="2"
+    d="M164 384 A236 236 0 0 0 636 384 L610 384 A210 210 0 0 1 190 384 Z" />
+
+  <!-- 3. Mantle -->
+  <path data-id="mantle" stroke-width="2"
+    d="M190 384 A210 210 0 0 0 610 384 L528 384 A128 128 0 0 1 272 384 Z" />
+
+  <!-- 2. Outer Core -->
+  <path data-id="outer_core" stroke-width="2"
+    d="M272 384 A128 128 0 0 0 528 384 L462 384 A62 62 0 0 1 338 384 Z" />
+
+  <!-- 1. Inner Core -->
+  <path data-id="inner_core" stroke-width="2"
+    d="M338 384 A62 62 0 0 0 462 384 Z" />
+</svg>

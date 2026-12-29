@@ -1,0 +1,122 @@
+{
+  "id": "post_soviet",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "cis",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -70,
+        -54,
+        0
+      ],
+      "fitBounds": [
+        [
+          20,
+          35
+        ],
+        [
+          140,
+          72
+        ]
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AM",
+      "mapFeatureId": "051",
+      "flagCode": "am"
+    },
+    {
+      "id": "AZ",
+      "mapFeatureId": "031",
+      "flagCode": "az"
+    },
+    {
+      "id": "BY",
+      "mapFeatureId": "112",
+      "flagCode": "by",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "EE",
+      "mapFeatureId": "233",
+      "flagCode": "ee"
+    },
+    {
+      "id": "GE",
+      "mapFeatureId": "268",
+      "flagCode": "ge"
+    },
+    {
+      "id": "KZ",
+      "mapFeatureId": "398",
+      "flagCode": "kz",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KG",
+      "mapFeatureId": "417",
+      "flagCode": "kg",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "LV",
+      "mapFeatureId": "428",
+      "flagCode": "lv"
+    },
+    {
+      "id": "LT",
+      "mapFeatureId": "440",
+      "flagCode": "lt"
+    },
+    {
+      "id": "MD",
+      "mapFeatureId": "498",
+      "flagCode": "md",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "RU",
+      "mapFeatureId": "643",
+      "flagCode": "ru"
+    },
+    {
+      "id": "TJ",
+      "mapFeatureId": "762",
+      "flagCode": "tj",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "TM",
+      "mapFeatureId": "795",
+      "flagCode": "tm",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "UA",
+      "mapFeatureId": "804",
+      "flagCode": "ua"
+    },
+    {
+      "id": "UZ",
+      "mapFeatureId": "860",
+      "flagCode": "uz"
+    }
+  ]
+}

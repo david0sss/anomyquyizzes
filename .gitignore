@@ -1,0 +1,26 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+.cache
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Temporary / test scripts
+csp-serve.cjs
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

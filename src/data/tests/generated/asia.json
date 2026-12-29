@@ -1,0 +1,288 @@
+{
+  "id": "asia",
+  "category": "regions",
+  "availableModes": [
+    "click",
+    "type_targeted",
+    "type_blitz",
+    "draw_flag"
+  ],
+  "availableQuestionTypes": [
+    "name",
+    "capital",
+    "flag"
+  ],
+  "previewIcon": "asia",
+  "mapSource": {
+    "type": "topojson",
+    "dataset": "world-50m",
+    "objectName": "countries",
+    "projection": {
+      "type": "azimuthalEqualArea",
+      "rotate": [
+        -90,
+        -30,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "AF",
+      "mapFeatureId": "004",
+      "flagCode": "af",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "AE",
+      "mapFeatureId": "784",
+      "flagCode": "ae"
+    },
+    {
+      "id": "AM",
+      "mapFeatureId": "051",
+      "flagCode": "am"
+    },
+    {
+      "id": "AZ",
+      "mapFeatureId": "031",
+      "flagCode": "az"
+    },
+    {
+      "id": "BD",
+      "mapFeatureId": "050",
+      "flagCode": "bd"
+    },
+    {
+      "id": "BH",
+      "mapFeatureId": "048",
+      "flagCode": "bh",
+      "markerCoords": [
+        50.55,
+        26
+      ]
+    },
+    {
+      "id": "BN",
+      "mapFeatureId": "096",
+      "flagCode": "bn"
+    },
+    {
+      "id": "BT",
+      "mapFeatureId": "064",
+      "flagCode": "bt",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "CN",
+      "mapFeatureId": "156",
+      "flagCode": "cn"
+    },
+    {
+      "id": "GE",
+      "mapFeatureId": "268",
+      "flagCode": "ge"
+    },
+    {
+      "id": "ID",
+      "mapFeatureId": "360",
+      "flagCode": "id"
+    },
+    {
+      "id": "IN",
+      "mapFeatureId": "356",
+      "flagCode": "in",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IR",
+      "mapFeatureId": "364",
+      "flagCode": "ir",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IQ",
+      "mapFeatureId": "368",
+      "flagCode": "iq",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "IL",
+      "mapFeatureId": "376",
+      "flagCode": "il"
+    },
+    {
+      "id": "JO",
+      "mapFeatureId": "400",
+      "flagCode": "jo"
+    },
+    {
+      "id": "JP",
+      "mapFeatureId": "392",
+      "flagCode": "jp"
+    },
+    {
+      "id": "KZ",
+      "mapFeatureId": "398",
+      "flagCode": "kz",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KG",
+      "mapFeatureId": "417",
+      "flagCode": "kg",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KH",
+      "mapFeatureId": "116",
+      "flagCode": "kh",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KR",
+      "mapFeatureId": "410",
+      "flagCode": "kr",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "KW",
+      "mapFeatureId": "414",
+      "flagCode": "kw"
+    },
+    {
+      "id": "LA",
+      "mapFeatureId": "418",
+      "flagCode": "la"
+    },
+    {
+      "id": "LB",
+      "mapFeatureId": "422",
+      "flagCode": "lb"
+    },
+    {
+      "id": "LK",
+      "mapFeatureId": "144",
+      "flagCode": "lk",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "MV",
+      "mapFeatureId": "462",
+      "flagCode": "mv",
+      "markerCoords": [
+        73,
+        3.25
+      ]
+    },
+    {
+      "id": "MM",
+      "mapFeatureId": "104",
+      "flagCode": "mm"
+    },
+    {
+      "id": "MN",
+      "mapFeatureId": "496",
+      "flagCode": "mn"
+    },
+    {
+      "id": "MY",
+      "mapFeatureId": "458",
+      "flagCode": "my"
+    },
+    {
+      "id": "NP",
+      "mapFeatureId": "524",
+      "flagCode": "np",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "OM",
+      "mapFeatureId": "512",
+      "flagCode": "om",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "PK",
+      "mapFeatureId": "586",
+      "flagCode": "pk"
+    },
+    {
+      "id": "PH",
+      "mapFeatureId": "608",
+      "flagCode": "ph"
+    },
+    {
+      "id": "KP",
+      "mapFeatureId": "408",
+      "flagCode": "kp"
+    },
+    {
+      "id": "QA",
+      "mapFeatureId": "634",
+      "flagCode": "qa"
+    },
+    {
+      "id": "SA",
+      "mapFeatureId": "682",
+      "flagCode": "sa",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "SG",
+      "mapFeatureId": "702",
+      "flagCode": "sg",
+      "markerCoords": [
+        103.8,
+        1.3667
+      ]
+    },
+    {
+      "id": "SY",
+      "mapFeatureId": "760",
+      "flagCode": "sy"
+    },
+    {
+      "id": "TH",
+      "mapFeatureId": "764",
+      "flagCode": "th"
+    },
+    {
+      "id": "TJ",
+      "mapFeatureId": "762",
+      "flagCode": "tj",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "TM",
+      "mapFeatureId": "795",
+      "flagCode": "tm",
+      "hasComplexEmblem": true
+    },
+    {
+      "id": "TL",
+      "mapFeatureId": "626",
+      "flagCode": "tl"
+    },
+    {
+      "id": "TR",
+      "mapFeatureId": "792",
+      "flagCode": "tr"
+    },
+    {
+      "id": "UZ",
+      "mapFeatureId": "860",
+      "flagCode": "uz"
+    },
+    {
+      "id": "VN",
+      "mapFeatureId": "704",
+      "flagCode": "vn"
+    },
+    {
+      "id": "YE",
+      "mapFeatureId": "887",
+      "flagCode": "ye"
+    }
+  ]
+}
