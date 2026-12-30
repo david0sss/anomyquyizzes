@@ -15,10 +15,17 @@ import { EXTRA_UI_BY_LANG } from './ui-extra-pack.mjs';
 import { FEEDBACK_UI_BY_LANG } from './ui-feedback-pack.mjs';
 import { SUGGEST_QUIZ_UI_BY_LANG as SUGGEST_BASE } from './ui-suggest-pack.mjs';
 import { SECURITY_UI_BY_LANG } from './ui-security-pack.mjs';
+import { TRIVIA_UI_BY_LANG } from './ui-trivia-pack.mjs';
 
-// Suggest-quiz strings + security strings share one merge slot (different top-level keys).
+// Suggest-quiz, security, and trivia UI strings share one merge slot cleanly via deepMerge.
 const SUGGEST_QUIZ_UI_BY_LANG = Object.fromEntries(
-  Object.keys(SUGGEST_BASE).map((l) => [l, { ...SUGGEST_BASE[l], ...(SECURITY_UI_BY_LANG[l] ?? {}) }])
+  Object.keys(SUGGEST_BASE).map((l) => [
+    l,
+    deepMerge(
+      deepMerge(SUGGEST_BASE[l], SECURITY_UI_BY_LANG[l] ?? {}),
+      TRIVIA_UI_BY_LANG[l] ?? {}
+    ),
+  ])
 );
 
 const require = createRequire(import.meta.url);

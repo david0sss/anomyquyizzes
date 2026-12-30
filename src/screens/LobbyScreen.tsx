@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
+  HelpCircle,
   Info,
   Keyboard,
   MousePointerClick,
@@ -129,6 +130,8 @@ export const LobbyScreen: React.FC = () => {
         <Keyboard className="w-4 h-4" />
       ) : mode === 'type_blitz' ? (
         <Zap className="w-4 h-4" />
+      ) : mode === 'trivia' ? (
+        <HelpCircle className="w-4 h-4" />
       ) : (
         <Palette className="w-4 h-4" />
       ),
@@ -255,23 +258,25 @@ export const LobbyScreen: React.FC = () => {
               <Play className="w-4 h-4 fill-current" />
               {t('lobby.startButton')}
             </Button>
-            <Button
-              variant="secondary"
-              size="lg"
-              fullWidth
-              onClick={() => {
-                const liveMode =
-                  settings.mode === 'type_blitz' ? 'type_targeted' : settings.mode;
-                const liveParams = new URLSearchParams({
-                  mode: liveMode,
-                  type: liveMode === 'draw_flag' ? 'flag' : settings.questionType,
-                });
-                navigate(`${toPath(`/live/host/${quiz.id}`)}?${liveParams.toString()}`);
-              }}
-            >
-              <Radio className="w-4 h-4 text-accent" />
-              {t('live.playWithFriends')}
-            </Button>
+            {!quiz.isTrivia && (
+              <Button
+                variant="secondary"
+                size="lg"
+                fullWidth
+                onClick={() => {
+                  const liveMode =
+                    settings.mode === 'type_blitz' ? 'type_targeted' : settings.mode;
+                  const liveParams = new URLSearchParams({
+                    mode: liveMode,
+                    type: liveMode === 'draw_flag' ? 'flag' : settings.questionType,
+                  });
+                  navigate(`${toPath(`/live/host/${quiz.id}`)}?${liveParams.toString()}`);
+                }}
+              >
+                <Radio className="w-4 h-4 text-accent" />
+                {t('live.playWithFriends')}
+              </Button>
+            )}
           </div>
 
           <p className="text-xs text-text-muted text-center leading-relaxed">

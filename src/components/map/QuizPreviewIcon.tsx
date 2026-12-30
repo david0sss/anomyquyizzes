@@ -2,18 +2,24 @@ import React from 'react';
 import {
   Activity,
   Compass,
+  Cpu,
+  Film,
   Flag,
   Globe,
+  History,
   Landmark,
   Layers,
+  Lightbulb,
   Map,
   MapPin,
   Microscope,
   Mountain,
   Orbit,
+  Palette,
   Palmtree,
   Sparkles,
   Sun,
+  Trophy,
   Waves,
 } from 'lucide-react';
 import type { PreviewIconType } from '../../types/quiz';
@@ -110,6 +116,18 @@ export const QuizPreviewIcon: React.FC<QuizPreviewIconProps> = ({ icon }) => {
         return <Orbit className="w-9 h-9" strokeWidth={1.5} />;
       case 'earth':
         return <Layers className="w-9 h-9" strokeWidth={1.5} />;
+      case 'history':
+        return <History className="w-9 h-9" strokeWidth={1.5} />;
+      case 'culture':
+        return <Palette className="w-9 h-9" strokeWidth={1.5} />;
+      case 'tech':
+        return <Cpu className="w-9 h-9" strokeWidth={1.5} />;
+      case 'general':
+        return <Lightbulb className="w-9 h-9" strokeWidth={1.5} />;
+      case 'pop_culture':
+        return <Film className="w-9 h-9" strokeWidth={1.5} />;
+      case 'sports':
+        return <Trophy className="w-9 h-9" strokeWidth={1.5} />;
       case 'cis':
       default:
         return <Map className="w-9 h-9" strokeWidth={1.5} />;

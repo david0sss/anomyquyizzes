@@ -11,9 +11,15 @@ export type TestCategory =
   | 'regions'
   | 'admin1'
   | 'science'
+  | 'history'
+  | 'culture'
+  | 'tech'
+  | 'general'
+  | 'pop_culture'
+  | 'sports'
   | 'other';
 
-export type GameMode = 'click' | 'type_targeted' | 'type_blitz' | 'draw_flag';
+export type GameMode = 'click' | 'type_targeted' | 'type_blitz' | 'draw_flag' | 'trivia';
 
 export type QuestionType = 'name' | 'capital' | 'flag' | 'coatOfArms';
 
@@ -105,7 +111,25 @@ export type PreviewIconType =
   | 'anatomy'
   | 'science'
   | 'astronomy'
-  | 'earth';
+  | 'earth'
+  | 'history'
+  | 'culture'
+  | 'tech'
+  | 'general'
+  | 'pop_culture'
+  | 'sports';
+
+export interface TriviaLocalizedText {
+  question: string;
+  options: string[];
+  explanation: string;
+}
+
+export interface TriviaQuestion {
+  id: string;
+  correctIndex: number;
+  locales: Record<string, TriviaLocalizedText>;
+}
 
 export interface QuizMeta {
   id: string;
@@ -117,6 +141,8 @@ export interface QuizMeta {
   coverImage?: string;
   /** Present on Admin-1 country region quizzes (ISO-2 uppercase, e.g. 'BE', 'JP') */
   countryIso2?: string;
+  /** True for multiple-choice trivia quizzes */
+  isTrivia?: boolean;
   loadConfig: () => Promise<QuizConfig>;
 }
 
@@ -128,6 +154,8 @@ export interface QuizConfig {
   previewIcon?: PreviewIconType;
   mapSource?: MapSource;
   entities: QuizEntity[];
+  /** Multiple-choice trivia questions (when mode includes 'trivia') */
+  triviaQuestions?: TriviaQuestion[];
   /** Optional per-quiz localized entity names loaded from public/maps/*.meta.json */
   localEntities?: Record<string, Record<string, EntityLocalization>>;
 }

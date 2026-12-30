@@ -1,12 +1,14 @@
 import { QUIZ_REGISTRY } from './registry';
 import admin1Entries from './admin1-registry.json';
 import scienceEntries from './science-registry.json';
+import triviaEntries from './trivia-registry.json';
 import type {
   EntityLocalization,
   Language,
   PreviewIconType,
   QuizConfig,
   QuizMeta,
+  TestCategory,
 } from '../../types/quiz';
 
 interface Admin1RawEntry {
@@ -18,6 +20,14 @@ interface Admin1RawEntry {
 interface ScienceRawEntry {
   id: string;
   category: 'science';
+  count: number;
+  previewIcon: PreviewIconType;
+  coverImage?: string;
+}
+
+interface TriviaRawEntry {
+  id: string;
+  category: Exclude<TestCategory, 'all'>;
   count: number;
   previewIcon: PreviewIconType;
   coverImage?: string;
@@ -44,6 +54,18 @@ const scienceQuizzes: QuizMeta[] = (scienceEntries as ScienceRawEntry[]).map((en
   loadConfig: () => fetchQuizMetaJson(`/maps/svg/${entry.id}.meta.json`),
 }));
 
+const triviaQuizzes: QuizMeta[] = (triviaEntries as TriviaRawEntry[]).map((entry) => ({
+  id: entry.id,
+  category: entry.category,
+  count: entry.count,
+  availableModes: ['trivia'],
+  availableQuestionTypes: ['name'],
+  previewIcon: entry.previewIcon,
+  coverImage: entry.coverImage,
+  isTrivia: true,
+  loadConfig: () => fetchQuizMetaJson(`/quizzes/trivia/${entry.id}.json`),
+}));
+
 const admin1Quizzes: QuizMeta[] = (admin1Entries as Admin1RawEntry[]).map((entry) => {
   const codeLower = entry.iso2.toLowerCase();
   return {
@@ -65,6 +87,7 @@ const admin1Quizzes: QuizMeta[] = (admin1Entries as Admin1RawEntry[]).map((entry
  */
 export const ALL_QUIZZES: QuizMeta[] = [
   ...QUIZ_REGISTRY,
+  ...triviaQuizzes,
   ...scienceQuizzes,
   ...admin1Quizzes,
 ];

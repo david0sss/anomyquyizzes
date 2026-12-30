@@ -34,7 +34,20 @@ import { Footer } from '../components/layout/Footer';
 import { AdSlot, Button, Card, PillGroup } from '../components/ui';
 import { QuizCard } from '../components/catalog/QuizCard';
 
-const CATEGORIES: TestCategory[] = ['all', 'world', 'europe', 'regions', 'admin1', 'science'];
+const CATEGORIES: TestCategory[] = [
+  'all',
+  'world',
+  'europe',
+  'regions',
+  'admin1',
+  'science',
+  'history',
+  'culture',
+  'tech',
+  'general',
+  'pop_culture',
+  'sports',
+];
 const PAGE_SIZE = 24;
 
 export const MainMenuScreen: React.FC = () => {

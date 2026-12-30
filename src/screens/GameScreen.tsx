@@ -28,6 +28,11 @@ import { MapCanvas, type MapCanvasHandle } from '../components/map/MapCanvas';
 const FlagDrawer = lazy(() =>
   import('../components/game/FlagDrawer').then((m) => ({ default: m.FlagDrawer }))
 );
+const TriviaGameView = lazy(() =>
+  import('../components/game/TriviaGameView').then((m) => ({
+    default: m.TriviaGameView,
+  }))
+);
 import { Button, ConfirmExitModal, FlagBadge, FloatingHud } from '../components/ui';
 import { useGameEngine, type GameSummary } from '../hooks/useGameEngine';
 import { useTimer } from '../hooks/useTimer';
@@ -618,6 +623,20 @@ export const GameScreen: React.FC = () => {
   }
 
   const sessionKey = `${quiz.id}-${settings.mode}-${settings.questionType}-${settings.timerEnabled}`;
+
+  if (settings.mode === 'trivia' && quiz.triviaQuestions?.length) {
+    return (
+      <Suspense
+        fallback={
+          <div className="min-h-screen bg-bg flex items-center justify-center">
+            <div className="w-7 h-7 rounded-full border-2 border-border-strong border-t-accent animate-spin" />
+          </div>
+        }
+      >
+        <TriviaGameView key={sessionKey} quiz={quiz} settings={settings} />
+      </Suspense>
+    );
+  }
 
   return <ActiveGameView key={sessionKey} quiz={quiz} settings={settings} />;
 };

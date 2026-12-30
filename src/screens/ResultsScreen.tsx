@@ -113,6 +113,7 @@ export const ResultsScreen: React.FC = () => {
   const comment = feedbackList[commentIndex % Math.max(1, feedbackList.length)] ?? '';
 
   const entityMap = new Map((quiz?.entities ?? []).map((e) => [e.id, e]));
+  const triviaMap = new Map((quiz?.triviaQuestions ?? []).map((q) => [q.id, q]));
 
   const mistakes = summary.results
     .filter((r) => r.status !== 'correct')
@@ -289,6 +290,36 @@ export const ResultsScreen: React.FC = () => {
             ) : (
               <div className="max-h-64 overflow-y-auto divide-y divide-border rounded-lg border border-border bg-surface">
                 {mistakes.map((item) => {
+                  const triviaQ = triviaMap.get(item.entityId);
+                  if (triviaQ) {
+                    const qLoc = triviaQ.locales[lang] ?? triviaQ.locales.en;
+                    const correctAnswer = qLoc?.options[triviaQ.correctIndex] ?? '';
+                    return (
+                      <div
+                        key={item.entityId}
+                        className="px-3.5 py-2.5 flex items-center justify-between gap-3 text-sm"
+                      >
+                        <div className="min-w-0 text-start">
+                          <span className="font-medium text-text-primary block truncate">
+                            {qLoc?.question}
+                          </span>
+                          {correctAnswer && (
+                            <span className="text-success-text text-xs block mt-0.5">
+                              {correctAnswer}
+                            </span>
+                          )}
+                        </div>
+                        <span
+                          className={`shrink-0 px-2.5 py-0.5 rounded-pill text-xs font-medium ${getBadgeClasses(
+                            item.status
+                          )}`}
+                        >
+                          {renderBadgeLabel(item)}
+                        </span>
+                      </div>
+                    );
+                  }
+
                   const entity = entityMap.get(item.entityId);
                   const loc = getEntity(item.entityId);
                   return (
