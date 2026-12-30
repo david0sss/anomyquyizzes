@@ -50,6 +50,16 @@ const LiveRoomScreen = lazy(() =>
     default: m.LiveRoomScreen,
   }))
 );
+const PrivacyPolicyScreen = lazy(() =>
+  import('./screens/PrivacyPolicyScreen').then((m) => ({
+    default: m.PrivacyPolicyScreen,
+  }))
+);
+const TermsOfServiceScreen = lazy(() =>
+  import('./screens/TermsOfServiceScreen').then((m) => ({
+    default: m.TermsOfServiceScreen,
+  }))
+);
 
 const PageLoader: React.FC = () => (
   <div className="min-h-screen bg-bg flex items-center justify-center">
@@ -117,6 +127,8 @@ export const App: React.FC = () => {
                 <Route path="/live/join" element={<LiveJoinScreen />} />
                 <Route path="/live/join/:roomCode" element={<LiveJoinScreen />} />
                 <Route path="/live/room/:roomCode" element={<LiveRoomScreen />} />
+                <Route path="/privacy" element={<PrivacyPolicyScreen />} />
+                <Route path="/terms" element={<TermsOfServiceScreen />} />
 
                 {/* All 13 additional languages via /:lang/... */}
                 <Route path="/:lang" element={<LocalizedLayout />}>
@@ -129,6 +141,8 @@ export const App: React.FC = () => {
                   <Route path="live/join" element={<LiveJoinScreen />} />
                   <Route path="live/join/:roomCode" element={<LiveJoinScreen />} />
                   <Route path="live/room/:roomCode" element={<LiveRoomScreen />} />
+                  <Route path="privacy" element={<PrivacyPolicyScreen />} />
+                  <Route path="terms" element={<TermsOfServiceScreen />} />
                 </Route>
 
                 {/* Fallback */}
