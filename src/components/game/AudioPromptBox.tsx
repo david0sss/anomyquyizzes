@@ -9,7 +9,7 @@ import {
   setAudioMuted,
   setAudioVolume,
   stopAllAudio,
-} from '../../utils/audioSynth';
+} from '../../utils/audioEngine';
 import { Button } from '../ui';
 
 interface AudioPromptBoxProps {
