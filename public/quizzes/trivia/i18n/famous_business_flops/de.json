@@ -1,0 +1,102 @@
+{
+  "fb-1": {
+    "question": "Im Jahr 1985 änderte Coca-Cola seine geheime, 99 Jahre alte Formel zu einem süßeren Geschmack, was massive Gegenreaktionen auslöste. Wie hieß es?",
+    "options": [
+      "Diät-Cola",
+      "New Coke",
+      "Cola Null",
+      "Crystal Pepsi"
+    ],
+    "explanation": "Nur 79 Tage später brachte Coca-Cola die Originalformel als „Coca-Cola Classic“ zurück."
+  },
+  "fb-2": {
+    "question": "Welcher Videoverleihriese lehnte im Jahr 2000 bekanntlich ein Angebot ab, Netflix für 50 Millionen Dollar zu kaufen?",
+    "options": [
+      "Blockbuster",
+      "Hollywood-Video",
+      "Redbox",
+      "MGM"
+    ],
+    "explanation": "Blockbuster meldete 2010 Insolvenz an, während Netflix zu einem weltweit führenden Streaming-Anbieter heranwuchs."
+  },
+  "fb-3": {
+    "question": "Welcher Fotoriesen-Ingenieur Steven Sasson erfand 1975 tatsächlich den ersten Digitalkamera-Prototyp, doch das Unternehmen zögerte, den Filmverkauf zu kannibalisieren?",
+    "options": [
+      "Polaroid",
+      "Fujifilm",
+      "Nikon",
+      "Kodak"
+    ],
+    "explanation": "Die Zurückhaltung von Kodak, frühzeitig umzusteigen, wurde zum Musterbeispiel für das Dilemma des Innovators."
+  },
+  "fb-4": {
+    "question": "Im Jahr 1995 brachte Apple-Chef Michael Spindler welches futuristische rundeckige Tablet/PDA auf den Markt, das unter Witzen über die Handschrifterkennung litt?",
+    "options": [
+      "iPad Mini",
+      "iPod Touch",
+      "Apple Newton MessagePad",
+      "Apple Pippin"
+    ],
+    "explanation": "Obwohl der Newton seiner Zeit voraus war, legte er den konzeptionellen Grundstein für spätere Handhelds."
+  },
+  "fb-5": {
+    "question": "Welche Megafusion im Jahr 2000 – mit einem Wert von über 160 Milliarden US-Dollar – wird allgemein als eine der schlimmsten Unternehmensfusionen der Geschichte bezeichnet?",
+    "options": [
+      "Disney–Pixar",
+      "AOL–Time Warner",
+      "Google–YouTube",
+      "Facebook–Instagram"
+    ],
+    "explanation": "Der Kampf der Kulturen und die Dotcom-Pleite führten zu massiven Abschreibungen."
+  },
+  "fb-6": {
+    "question": "Welche Ford-Automarke von 1957 wurde als „das Auto der Zukunft“ gepriesen, wurde aber aufgrund von Design- und Qualitätsmängeln zum Synonym für Marketingversagen?",
+    "options": [
+      "Edsel",
+      "Mustang",
+      "Donnervogel",
+      "Bronco"
+    ],
+    "explanation": "Ford verlor durch den Edsel etwa 250 Millionen US-Dollar, bevor er ihn 1959 einstellte."
+  },
+  "fb-7": {
+    "question": "In 2006, Yahoo! Welches schnell wachsende soziale Netzwerk hätte beinahe für 1 Milliarde US-Dollar gekauft, bevor es sein Angebot auf 850 Millionen US-Dollar senkte, wodurch der Deal scheiterte?",
+    "options": [
+      "LinkedIn",
+      "Pinterest",
+      "Snapchat",
+      "Facebook"
+    ],
+    "explanation": "Mark Zuckerberg lehnte das reduzierte Angebot ab und baute Meta zu einem Billionen-Dollar-Unternehmen aus."
+  },
+  "fb-8": {
+    "question": "Warum gelang es „Google Glass“ (2013) nicht, die breite Akzeptanz bei den Verbrauchern zu finden?",
+    "options": [
+      "Es hatte keine Kamera",
+      "Es funktionierte nur unter Wasser",
+      "Hoher Preis von 1.500 US-Dollar, kurze Akkulaufzeit und Bedenken hinsichtlich der Privatsphäre der Öffentlichkeit bei Kameras, die am Gesicht getragen werden",
+      "Es war ein Desktop-Kabel erforderlich"
+    ],
+    "explanation": "Das Produkt wurde später in Nischenunternehmen in Lagerhäusern und in der Chirurgie eingesetzt."
+  },
+  "fb-9": {
+    "question": "Welches Überschall-Passagierflugzeug war ein technologischer Triumph, aber ein kommerzieller Misserfolg, der 2003 endgültig in den Ruhestand ging?",
+    "options": [
+      "Boeing 747",
+      "Concorde",
+      "Airbus A320",
+      "Lockheed TriStar"
+    ],
+    "explanation": "Hoher Treibstoffverbrauch, Überschallknallverbote an Land und Wartungskosten schränkten die Rentabilität ein."
+  },
+  "fb-10": {
+    "question": "Was geschah 1999, als der Mars Climate Orbiter der NASA in der Marsatmosphäre verglühte?",
+    "options": [
+      "Ein Ingenieurteam verwendete imperiale Einheiten (Pfundsekunden), während ein anderes metrische Einheiten (Newtonsekunden) verwendete.",
+      "Sonnenkollektoren sind geschmolzen",
+      "Ein Meteor hat es getroffen",
+      "Fuel froze"
+    ],
+    "explanation": "Eine einfache Nichtübereinstimmung der Einheitenumrechnung kostete ein Raumschiff 125 Millionen US-Dollar."
+  }
+}

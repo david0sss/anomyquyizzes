@@ -19,8 +19,11 @@ import { TRIVIA_UI_BY_LANG } from './ui-trivia-pack.mjs';
 import { TRIVIA_50_PART_A } from './ui-trivia-50-a.mjs';
 import { TRIVIA_50_PART_B } from './ui-trivia-50-b.mjs';
 import { UI_9_NEW_BY_LANG } from './ui-9-new-pack.mjs';
+import { UI_27_PART_A } from './ui-27-a.mjs';
+import { UI_27_PART_B } from './ui-27-b.mjs';
 
 const TRIVIA_50_BY_LANG = { ...TRIVIA_50_PART_A, ...TRIVIA_50_PART_B };
+const UI_27_NEW_BY_LANG = { ...UI_27_PART_A, ...UI_27_PART_B };
 
 // Suggest-quiz, security, and trivia UI strings share one merge slot cleanly via deepMerge.
 const SUGGEST_QUIZ_UI_BY_LANG = Object.fromEntries(
@@ -29,12 +32,15 @@ const SUGGEST_QUIZ_UI_BY_LANG = Object.fromEntries(
     deepMerge(
       deepMerge(
         deepMerge(
-          deepMerge(SUGGEST_BASE[l], SECURITY_UI_BY_LANG[l] ?? {}),
-          TRIVIA_UI_BY_LANG[l] ?? {}
+          deepMerge(
+            deepMerge(SUGGEST_BASE[l], SECURITY_UI_BY_LANG[l] ?? {}),
+            TRIVIA_UI_BY_LANG[l] ?? {}
+          ),
+          TRIVIA_50_BY_LANG[l] ?? {}
         ),
-        TRIVIA_50_BY_LANG[l] ?? {}
+        UI_9_NEW_BY_LANG[l] ?? {}
       ),
-      UI_9_NEW_BY_LANG[l] ?? {}
+      UI_27_NEW_BY_LANG[l] ?? {}
     ),
   ])
 );

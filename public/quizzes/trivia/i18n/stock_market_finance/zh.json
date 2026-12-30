@@ -1,0 +1,102 @@
+{
+  "sm-1": {
+    "question": "什么是上市公司向股东支付的“股息”？",
+    "options": [
+      "A fine for late taxes",
+      "A loan from a bank",
+      "A portion of corporate profits distributed to stockholders",
+      "开户价格"
+    ],
+    "explanation": "许多成熟的公司每季度支付现金股息。"
+  },
+  "sm-2": {
+    "question": "公司的“市值”（市值）是如何计算的？",
+    "options": [
+      "股价乘以已发行股份总数",
+      "年收入减去租金",
+      "金库内现金总额",
+      "员工人数乘以工资"
+    ],
+    "explanation": "一家拥有 1000 万股每股 50 美元股票的公司的市值为 5 亿美元。"
+  },
+  "sm-3": {
+    "question": "投资中“ETF”代表什么？",
+    "options": [
+      "Electronic Tax Form",
+      "股权信托费用",
+      "External Trade Fund",
+      "Exchange-Traded Fund"
+    ],
+    "explanation": "ETF 像个股一样在证券交易所进行交易，同时持有多元化的一揽子资产。"
+  },
+  "sm-4": {
+    "question": "哪个主要指数追踪美国最大的 500 家上市公司？",
+    "options": [
+      "Nikkei 225",
+      "标准普尔 500 指数",
+      "富时100指数",
+      "DAX 40"
+    ],
+    "explanation": "富时 100 指数为英国指数，DAX 指数为德国指数，日经 225 指数为日本指数。"
+  },
+  "sm-5": {
+    "question": "投资组合中的“多元化”意味着什么？",
+    "options": [
+      "将100%的资金投入一只热门股票",
+      "每分钟查看价格",
+      "Spreading investments across different assets/sectors to reduce risk",
+      "只持有现金"
+    ],
+    "explanation": "“不要把所有鸡蛋放在一个篮子里”是多元化的核心规则。"
+  },
+  "sm-6": {
+    "question": "什么是资产的“流动性”？",
+    "options": [
+      "How quickly and easily an asset can be converted into cash without losing value",
+      "是否存放在银行",
+      "Its annual interest rate",
+      "Its physical weight"
+    ],
+    "explanation": "现金和大盘股流动性高；房地产的流动性相对较差。"
+  },
+  "sm-7": {
+    "question": "哪个央行为欧元区制定利率和货币政策？",
+    "options": [
+      "Bank of England",
+      "美联储",
+      "瑞士国家银行",
+      "欧洲中央银行（ECB）"
+    ],
+    "explanation": "欧洲央行总部位于德国法兰克福，负责监管欧元。"
+  },
+  "sm-8": {
+    "question": "在会计中，“ROI”代表什么？",
+    "options": [
+      "Rate of Inflation",
+      "投资回报率",
+      "破产风险",
+      "Reserve of Income"
+    ],
+    "explanation": "投资回报率=（净利润/投资成本）×100%。"
+  },
+  "sm-9": {
+    "question": "什么是股票“卖空”？",
+    "options": [
+      "10 分钟内买入股票",
+      "购买细价股票",
+      "Borrowing shares to sell now, hoping to buy them back cheaper later if the price drops",
+      "Refusing to pay taxes"
+    ],
+    "explanation": "当价格下跌时，卖空者会获利，但如果价格飙升，理论上就会面临无限的风险。"
+  },
+  "sm-10": {
+    "question": "与触发最密切相关的“2008年全球金融危机”是什么？",
+    "options": [
+      "The collapse of the US subprime mortgage bubble and Lehman Brothers bankruptcy",
+      "Wi-Fi 的发明",
+      "突然出现黄金短缺",
+      "The dot-com boom of 1998"
+    ],
+    "explanation": "这导致了全球范围内更严格的银行资本规则。"
+  }
+}

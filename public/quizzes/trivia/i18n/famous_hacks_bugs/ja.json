@@ -1,0 +1,102 @@
+{
+  "fh-1": {
+    "question": "なぜ政府や企業は 2000 年 1 月 1 日より前に「2000 年問題」の準備に数十億ドルを費やしたのでしょうか?",
+    "options": [
+      "モニターに数字 2 が表示されない",
+      "Older software stored years as two digits (\"99\"), risking \"00\" being read as 1900",
+      "深夜にCPUが過熱",
+      "衛星が GPS を失った"
+    ],
+    "explanation": "長年にわたる積極的なパッチ適用により、広範な混乱が防止されました。"
+  },
+  "fh-2": {
+    "question": "1996 年、ヨーロッパのアリアン 5 ロケットの初飛行 (501 便) で何が起こりましたか?",
+    "options": [
+      "A 64-bit floating-point number overflowed when converted to a 16-bit integer, causing self-destruction 37 seconds after launch",
+      "燃料がなくなった",
+      "鳥がノーズコーンに衝突しました",
+      "地上職員が発射キーを忘れた"
+    ],
+    "explanation": "アリアン 4 の慣性誘導ソフトウェアを再利用したことが致命的なオーバーフローを引き起こしました。"
+  },
+  "fh-3": {
+    "question": "大学院生ロバート・タッパン・モリスが1988年に発表した「モリス・ワーム」とは何だったのでしょうか？",
+    "options": [
+      "最初のウイルス対策プログラム",
+      "任天堂のビデオゲームウイルス",
+      "スマートフォンのトロイの木馬",
+      "One of the earliest self-replicating Internet worms, slowing ~10% of ARPANET computers"
+    ],
+    "explanation": "これは、CERT (Computer Emergency Response Team) の創設に直接つながりました。"
+  },
+  "fh-4": {
+    "question": "2014 年に OpenSSL で発見された重大な欠陥により、攻撃者はサーバーの機密メモリ (キーやパスワードを含む) を読み取ることができました。",
+    "options": [
+      "スペクター",
+      "ワナクライ",
+      "ハートブリード",
+      "Log4Shell"
+    ],
+    "explanation": "Heartbleed は、当時、世界の安全な Web サーバーの推定約 17% に影響を与えました。"
+  },
+  "fh-5": {
+    "question": "サイバーセキュリティにおける「ソーシャルエンジニアリング」とは何ですか?",
+    "options": [
+      "ソーシャルメディアアプリの構築",
+      "Manipulating people psychologically into giving up confidential info or access",
+      "サーバー冷却の最適化",
+      "オープンソースのドキュメントを書く"
+    ],
+    "explanation": "技術的なファイアウォールが強力な場合、人間が標的になることがよくあります。"
+  },
+  "fh-6": {
+    "question": "2017 年に、EternalBlue Windows エクスプロイトを介して病院や企業に急速に広まった世界的なランサムウェア ワームはどれですか?",
+    "options": [
+      "ワナクライ",
+      "愛してる",
+      "コードレッド",
+      "メリッサ"
+    ],
+    "explanation": "セキュリティ研究者 (「MalwareTech」) が、キルスイッチ ドメインを登録することで誤ってその拡散を阻止してしまいました。"
+  },
+  "fh-7": {
+    "question": "「バグ報奨金」プログラムとは何ですか?",
+    "options": [
+      "プログラマーに課せられる罰金",
+      "古いコードを削除する",
+      "ハードウェアのリサイクル",
+      "A reward offered by tech companies to ethical hackers who responsibly report security flaws"
+    ],
+    "explanation": "主要なプラットフォームは、重大な脆弱性のレポートに数千ドルを支払います。"
+  },
+  "fh-8": {
+    "question": "Web アプリケーションのセキュリティにおける「XSS」とは何の略ですか?",
+    "options": [
+      "XMLサーバー同期",
+      "エクストラセキュアソケット",
+      "クロスサイトスクリプティング",
+      "外部システムのスキャン"
+    ],
+    "explanation": "XSS は、信頼できないユーザー入力が別のユーザーのブラウザで JavaScript として実行されるときに発生します。"
+  },
+  "fh-9": {
+    "question": "2038 年に、今後の 32 ビット時間管理の制限は、古い Unix システムの Y2K に類似するものはどれですか?",
+    "options": [
+      "12時間時計のバグ",
+      "2038 年問題 (1970 年 1 月 1 日以降の 32 ビット符号付き秒数のオーバーフロー)",
+      "リープセカンドクラッシュ",
+      "IPv4枯渇"
+    ],
+    "explanation": "最新の 64 ビット システムは、このオーバーフローを約 2,920 億年先の将来に押し広げます。"
+  },
+  "fh-10": {
+    "question": "「エンドツーエンド暗号化」(E2EE) はメッセージング アプリで何を保証しますか?",
+    "options": [
+      "メッセージを読めるのは送信者と意図した受信者だけであり、サーバープロバイダーでもメッセージを復号化することはできません。",
+      "メッセージは 1 秒以内に削除されます",
+      "Wi-Fi の速度が速くなります",
+      "広告がブロックされています"
+    ],
+    "explanation": "Signal と WhatsApp は、公開キー暗号化に基づく E2EE プロトコルを使用します。"
+  }
+}

@@ -12,6 +12,8 @@ import { PACK_2_QUIZZES } from './trivia-packs/pack2-history-tech.mjs';
 import { PACK_3_QUIZZES } from './trivia-packs/pack3-culture-pop.mjs';
 import { PACK_4_QUIZZES } from './trivia-packs/pack4-sports-food-logic.mjs';
 import { PACK_5_QUIZZES } from './trivia-packs/pack5-9-new-modes.mjs';
+import { PACK_6A_QUIZZES } from './trivia-packs/pack6-a.mjs';
+import { PACK_6B_QUIZZES } from './trivia-packs/pack6-27-quizzes.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -962,6 +964,8 @@ const ALL_TRIVIA_QUIZZES = [
   ...PACK_3_QUIZZES,
   ...PACK_4_QUIZZES,
   ...PACK_5_QUIZZES,
+  ...PACK_6A_QUIZZES,
+  ...PACK_6B_QUIZZES,
 ];
 
 // Data integrity checks

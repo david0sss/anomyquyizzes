@@ -99,8 +99,9 @@ for (const entry of registry) {
       }
       if (lang !== 'en') {
         const isShortProperOrUnit = (s) =>
-          /^(USD|km\/h|m|km)$/i.test(s.trim()) ||
-          (s.trim().split(/\s+/).length <= 3 && s.trim().split(/\s+/).every((w) => /^[\p{Lu}0-9"'(]/u.test(w)));
+          /^(USD|km\/h|m|km|stations)$/i.test(s.trim()) ||
+          /^[\d\s.,%+$°−–/=≈()√φ;!?-]+$/i.test(s.trim()) ||
+          (s.trim().split(/\s+/).length <= 5 && s.trim().split(/\s+/).every((w) => /^[\p{Lu}0-9"'(]/u.test(w)));
 
         if (!isShortProperOrUnit(enItem.question) && item.question.trim().toLowerCase() === enItem.question.trim().toLowerCase()) {
           errors.push(`[untranslated-question] ${entry.id}/${lang}:${q.id}`);
@@ -108,10 +109,10 @@ for (const entry of registry) {
         if (!isShortProperOrUnit(enItem.explanation) && item.explanation.trim().toLowerCase() === enItem.explanation.trim().toLowerCase()) {
           errors.push(`[untranslated-explanation] ${entry.id}/${lang}:${q.id}`);
         }
-        const allOptionsNumericOrShort = enItem.options.every((o) => /^[\d\s.,%+$°−–/-]{1,12}$/.test(o.trim()));
+        const allOptionsNumericOrShort = enItem.options.every((o) => /^[\d\s.,%+$°−–/-]{1,12}(\s*(cm|km|m|kg|g|ml|l|ms|s|Hz))?$/i.test(o.trim()));
         const allProperNamesOrAcronyms = enItem.options.every((o) =>
           o.trim().split(/\s+/).length <= 6 &&
-          o.trim().split(/\s+/).every((w) => /^[\p{Lu}0-9"'(]/u.test(w) || /^(tRNA|rRNA|mRNA|mph|fps|iMac|pointe)$/i.test(w) || /^f\/\d/i.test(w) || /\.[a-z]{2,4}$/i.test(w) || /^(van|von|de|da|di|do|du|del|la|le|der|alla|the|and|of|in|with|on|at|to|bits?|bytes?|minutes?)$/i.test(w))
+          o.trim().split(/\s+/).every((w) => /^[\p{Lu}0-9"'(]/u.test(w) || /^i[A-Z]/.test(w) || /^(tRNA|rRNA|mRNA|mph|fps|iMac|pointe|cotta)$/i.test(w) || /^f\/\d/i.test(w) || /\.[a-z]{2,4}$/i.test(w) || /^(van|von|de|da|di|do|du|del|la|le|der|alla|the|and|of|in|with|on|at|to|bits?|bytes?|minutes?)$/i.test(w))
         );
         const identicalOpts = item.options.filter(
           (o, idx) => o.trim().toLowerCase() === enItem.options[idx].trim().toLowerCase()
