@@ -54,5 +54,355 @@
     "count": 12,
     "previewIcon": "sports",
     "coverImage": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "rivers_lakes",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "oceania",
+    "coverImage": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "peaks_volcanoes",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "asia",
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "archipelagos_straits",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "islands",
+    "coverImage": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_wonders",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "g20",
+    "coverImage": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_cuisines",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "europe",
+    "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "currencies_languages",
+    "category": "world",
+    "count": 10,
+    "previewIcon": "world",
+    "coverImage": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "periodic_table",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "science",
+    "coverImage": "https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "human_anatomy",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "anatomy",
+    "coverImage": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "genetics_biology",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "science",
+    "coverImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "physics_laws",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "animal_kingdom",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "science",
+    "coverImage": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "oceans_abyss",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "oceania",
+    "coverImage": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "botany_plants",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "earth",
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "nasa_esa_missions",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "moons_rings",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1614732414444-096e5f1122d5?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "galaxies_nebulae",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1462332420958-a05d1e002413?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "stars_constellations",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "spaceflight_history",
+    "category": "science",
+    "count": 10,
+    "previewIcon": "astronomy",
+    "coverImage": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "ancient_world",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "history",
+    "coverImage": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "middle_ages",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "history",
+    "coverImage": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "renaissance_age",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "twentieth_century",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "history",
+    "coverImage": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "great_inventors",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "which_came_first",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "history",
+    "coverImage": "https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_empires",
+    "category": "history",
+    "count": 10,
+    "previewIcon": "g20",
+    "coverImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "computing_history",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "programming_langs",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "cybersecurity_crypto",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "internet_culture",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "general",
+    "coverImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "gadgets_consoles",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "ai_robotics",
+    "category": "tech",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "cult_movies",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "pop_culture",
+    "coverImage": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "oscars_directors",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "pop_culture",
+    "coverImage": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "tv_series",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "pop_culture",
+    "coverImage": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "rock_pop_electronic",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "pop_culture",
+    "coverImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "classical_composers",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "video_games_history",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "tech",
+    "coverImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "anime_comics",
+    "category": "pop_culture",
+    "count": 10,
+    "previewIcon": "pop_culture",
+    "coverImage": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "famous_paintings",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_architecture",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_literature",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_mythology",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "history",
+    "coverImage": "https://images.unsplash.com/photo-1565060169194-19fabf63012c?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "photography_history",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "theater_ballet",
+    "category": "culture",
+    "count": 10,
+    "previewIcon": "culture",
+    "coverImage": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "olympic_games",
+    "category": "sports",
+    "count": 10,
+    "previewIcon": "sports",
+    "coverImage": "https://images.unsplash.com/photo-1569517282132-25d22f4573e4?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "football_world_cup",
+    "category": "sports",
+    "count": 10,
+    "previewIcon": "sports",
+    "coverImage": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "motorsport_f1",
+    "category": "sports",
+    "count": 10,
+    "previewIcon": "sports",
+    "coverImage": "https://images.unsplash.com/photo-1541447271487-09612b3f49f7?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "chess_boardgames",
+    "category": "sports",
+    "count": 10,
+    "previewIcon": "general",
+    "coverImage": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "logic_paradoxes",
+    "category": "general",
+    "count": 10,
+    "previewIcon": "general",
+    "coverImage": "https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "world_records_facts",
+    "category": "general",
+    "count": 10,
+    "previewIcon": "general",
+    "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=75"
   }
 ]
