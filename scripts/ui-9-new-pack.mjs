@@ -28,7 +28,7 @@ export const UI_9_NEW_BY_LANG = {
     game: {
       trueFalse: { true: 'True', false: 'Myth / False', keyboardHint: 'Keys 1 / 2 (or T / F) · Enter for next' },
       higherLower: { knownLabel: 'Known value', compareLabel: 'Higher or Lower?', higher: 'Higher', lower: 'Lower', streak: 'Streak: {{count}}', best: 'Best: {{count}}' },
-      audio: { ready: 'Sound ready', playing: 'Playing sound...', play: 'Play sound', replay: 'Replay', hint: 'Synthesized locally via Web Audio API' },
+      audio: { ready: 'Sound ready', playing: 'Playing sound...', play: 'Play sound', replay: 'Replay', hint: 'Synthesized locally via Web Audio API', mute: 'Mute', unmute: 'Unmute', volume: 'Volume' },
     },
     tests: {
       brands_logos: { title: 'Guess the Brand & Logo', description: 'Identify iconic companies from stylized vector silhouettes.' },
@@ -68,7 +68,7 @@ export const UI_9_NEW_BY_LANG = {
     game: {
       trueFalse: { true: 'Правда', false: 'Миф', keyboardHint: 'Клавиши 1 / 2 · Enter далее' },
       higherLower: { knownLabel: 'Известное значение', compareLabel: 'Больше или меньше?', higher: 'Больше', lower: 'Меньше', streak: 'Серия: {{count}}', best: 'Рекорд: {{count}}' },
-      audio: { ready: 'Звук готов', playing: 'Воспроизведение...', play: 'Прослушать звук', replay: 'Повторить', hint: 'Локальный синтез через Web Audio API' },
+      audio: { ready: 'Звук готов', playing: 'Воспроизведение...', play: 'Прослушать звук', replay: 'Повторить', hint: 'Локальный синтез через Web Audio API', mute: 'Выключить звук', unmute: 'Включить звук', volume: 'Громкость' },
     },
     tests: {
       brands_logos: { title: 'Угадай логотип и бренд', description: 'Узнайте известные компании по минималистичным векторным силуэтам.' },
