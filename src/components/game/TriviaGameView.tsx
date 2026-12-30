@@ -14,6 +14,12 @@ import { getQuizMetaById, getQuizTitle } from '../../data/tests/catalog';
 import { trackEvent } from '../../utils/analytics';
 import { recordQuizCompletion } from '../../utils/recommendations';
 import { formatDuration } from '../../utils/textMatch';
+import {
+  getCachedTriviaLocale,
+  loadTriviaLocale,
+  resolveTriviaQuestionText,
+  type TriviaLocaleMap,
+} from '../../utils/triviaI18n';
 import { useTimer } from '../../hooks/useTimer';
 import type { GameSummary } from '../../hooks/useGameEngine';
 import type {
@@ -56,6 +62,37 @@ export const TriviaGameView: React.FC<TriviaGameViewProps> = ({ quiz, settings }
   const [results, setResults] = useState<EntityResult[]>([]);
   const [exitModalOpen, setExitModalOpen] = useState(false);
 
+  const [localeState, setLocaleState] = useState<{
+    lang: string;
+    map: TriviaLocaleMap | null;
+  }>(() => ({
+    lang,
+    map: quiz.triviaQuestions?.[0]?.locales[lang]
+      ? null
+      : getCachedTriviaLocale(quiz.id, lang),
+  }));
+
+  const hasInlineLocale = Boolean(quiz.triviaQuestions?.[0]?.locales[lang]);
+  const isLocaleReady = hasInlineLocale || localeState.lang === lang;
+
+  useEffect(() => {
+    if (hasInlineLocale) return;
+    const cached = getCachedTriviaLocale(quiz.id, lang);
+    if (cached) {
+      setLocaleState({ lang, map: cached });
+      return;
+    }
+    let active = true;
+    loadTriviaLocale(quiz.id, lang).then((loaded) => {
+      if (active) {
+        setLocaleState({ lang, map: loaded });
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [quiz.id, lang, hasInlineLocale]);
+
   const timer = useTimer(settings.timerEnabled);
   const elapsedRef = useRef(0);
   elapsedRef.current = timer.elapsedSeconds;
@@ -82,7 +119,11 @@ export const TriviaGameView: React.FC<TriviaGameViewProps> = ({ quiz, settings }
   const answered = selectedIndex !== null;
 
   const localized = currentQuestion
-    ? currentQuestion.locales[lang] ?? currentQuestion.locales.en
+    ? resolveTriviaQuestionText(
+        currentQuestion,
+        lang,
+        localeState.lang === lang ? localeState.map : null
+      )
     : undefined;
 
   const correctCount = results.filter((r) => r.status === 'correct').length;
@@ -178,6 +219,14 @@ export const TriviaGameView: React.FC<TriviaGameViewProps> = ({ quiz, settings }
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [exitModalOpen, answered, localized, handleSelectOption, handleNext]);
+
+  if (!isLocaleReady) {
+    return (
+      <div className="min-h-screen bg-bg flex items-center justify-center">
+        <div className="w-7 h-7 rounded-full border-2 border-border-strong border-t-accent animate-spin" />
+      </div>
+    );
+  }
 
   if (!currentQuestion || !localized) {
     return null;

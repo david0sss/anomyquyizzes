@@ -12,6 +12,12 @@ import {
 import type { EntityResult, FeedbackRanges, GameSettings, QuizConfig } from '../types/quiz';
 import type { GameSummary } from '../hooks/useGameEngine';
 import { formatDuration } from '../utils/textMatch';
+import {
+  getCachedTriviaLocale,
+  loadTriviaLocale,
+  resolveTriviaQuestionText,
+  type TriviaLocaleMap,
+} from '../utils/triviaI18n';
 import { generateShareCard } from '../utils/shareCard';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
@@ -74,6 +80,7 @@ export const ResultsScreen: React.FC = () => {
     lang,
   });
   const [quiz, setQuiz] = useState<QuizConfig | null>(null);
+  const [triviaLocaleMap, setTriviaLocaleMap] = useState<TriviaLocaleMap | null>(null);
   const getEntity = (id: string) => resolveQuizEntity(quiz, id, lang, getGlobalEntity);
   const [shareModalOpen, setShareModalOpen] = useState(false);
   const [shareImageUrl, setShareImageUrl] = useState<string | null>(null);
@@ -92,6 +99,25 @@ export const ResultsScreen: React.FC = () => {
       active = false;
     };
   }, [testId, meta]);
+
+  useEffect(() => {
+    if (!quiz?.triviaQuestions?.length || quiz.triviaQuestions[0]?.locales[lang]) {
+      setTriviaLocaleMap(null);
+      return;
+    }
+    const cached = getCachedTriviaLocale(quiz.id, lang);
+    if (cached) {
+      setTriviaLocaleMap(cached);
+      return;
+    }
+    let active = true;
+    loadTriviaLocale(quiz.id, lang).then((loaded) => {
+      if (active) setTriviaLocaleMap(loaded);
+    });
+    return () => {
+      active = false;
+    };
+  }, [quiz, lang]);
 
   const commentIndex = useMemo(() => {
     if (!summary) return 0;
@@ -292,7 +318,7 @@ export const ResultsScreen: React.FC = () => {
                 {mistakes.map((item) => {
                   const triviaQ = triviaMap.get(item.entityId);
                   if (triviaQ) {
-                    const qLoc = triviaQ.locales[lang] ?? triviaQ.locales.en;
+                    const qLoc = resolveTriviaQuestionText(triviaQ, lang, triviaLocaleMap);
                     const correctAnswer = qLoc?.options[triviaQ.correctIndex] ?? '';
                     return (
                       <div

@@ -22,6 +22,7 @@ import {
   loadQuizById,
 } from '../data/tests/catalog';
 import { getSavedLobbySettings, saveLobbySettings } from '../utils/storage';
+import { loadTriviaLocale } from '../utils/triviaI18n';
 import { trackEvent } from '../utils/analytics';
 import { recordQuizLaunch } from '../utils/recommendations';
 import type { GameMode, GameSettings, QuestionType, QuizMeta } from '../types/quiz';
@@ -80,12 +81,15 @@ export const LobbyScreen: React.FC = () => {
     saveLobbySettings(settings);
   }, [settings]);
 
-  // Prefetch quiz config JSON in the background so Start feels instant
+  // Prefetch quiz config JSON (and trivia locale if applicable) in the background so Start feels instant
   useEffect(() => {
     if (testId && quiz) {
       void loadQuizById(testId);
+      if (quiz.isTrivia) {
+        void loadTriviaLocale(testId, lang);
+      }
     }
-  }, [testId, quiz]);
+  }, [testId, quiz, lang]);
 
   // Reset settings if testId changes
   useEffect(() => {
