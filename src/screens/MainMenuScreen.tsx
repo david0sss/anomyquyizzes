@@ -20,7 +20,7 @@ import {
   getQuizMetaById,
   getQuizTitle,
 } from '../data/tests/catalog';
-import type { QuizMeta, TestCategory } from '../types/quiz';
+import type { MechanicFilter, QuizMeta, TestCategory } from '../types/quiz';
 import {
   getFavorites,
   getRecentlyPlayedQuizzes,
@@ -47,6 +47,23 @@ const CATEGORIES: TestCategory[] = [
   'general',
   'pop_culture',
   'sports',
+  'brands',
+  'myths',
+  'higher_lower',
+  'economics',
+  'road_signs',
+  'audio',
+  'visual_geo',
+  'professions',
+];
+const MECHANICS: MechanicFilter[] = [
+  'all',
+  'trivia',
+  'true_false',
+  'higher_lower',
+  'audio',
+  'visual',
+  'map',
 ];
 const PAGE_SIZE = 24;
 
@@ -57,16 +74,17 @@ export const MainMenuScreen: React.FC = () => {
   const navigate = useNavigate();
 
   const [selectedCategory, setSelectedCategory] = useState<TestCategory>('all');
+  const [selectedMechanic, setSelectedMechanic] = useState<MechanicFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [favoriteIds, setFavoriteIds] = useState<string[]>(() => getFavorites());
   const [trendingPeriod, setTrendingPeriod] = useState<TrendingPeriod>('today');
   const [trendingQuizzes, setTrendingQuizzes] = useState<QuizMeta[]>([]);
 
-  // Reset pagination when category or search changes
+  // Reset pagination when category, mechanic, or search changes
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, selectedMechanic, searchQuery]);
 
   useSeo({
     title: t('seo.menuTitle'),
@@ -106,12 +124,17 @@ export const MainMenuScreen: React.FC = () => {
       if (selectedCategory !== 'all' && quiz.category !== selectedCategory) {
         return false;
       }
+      if (selectedMechanic !== 'all') {
+        const quizMechanic: Exclude<MechanicFilter, 'all'> =
+          quiz.mechanic ?? (quiz.isTrivia ? 'trivia' : 'map');
+        if (quizMechanic !== selectedMechanic) return false;
+      }
       if (!q) return true;
       const title = getQuizTitle(quiz, lang, t).toLowerCase();
       const desc = getQuizDescription(quiz, lang, t).toLowerCase();
       return title.includes(q) || desc.includes(q) || quiz.id.includes(q);
     });
-  }, [selectedCategory, searchQuery, lang, t]);
+  }, [selectedCategory, selectedMechanic, searchQuery, lang, t]);
 
   const visibleTests = useMemo(
     () => filteredTests.slice(0, visibleCount),
@@ -128,6 +151,15 @@ export const MainMenuScreen: React.FC = () => {
     [t]
   );
 
+  const mechanicOptions = useMemo(
+    () =>
+      MECHANICS.map((mech) => ({
+        value: mech,
+        label: t(`menu.mechanics.${mech}`),
+      })),
+    [t]
+  );
+
   const handleToggleFavorite = (quizId: string) => {
     const next = toggleFavorite(quizId);
     setFavoriteIds(next);
@@ -138,7 +170,10 @@ export const MainMenuScreen: React.FC = () => {
     navigate(toPath(`/quizzes/${quizId}`));
   };
 
-  const isFiltering = selectedCategory !== 'all' || searchQuery.trim().length > 0;
+  const isFiltering =
+    selectedCategory !== 'all' ||
+    selectedMechanic !== 'all' ||
+    searchQuery.trim().length > 0;
 
   return (
     <div className="min-h-screen flex flex-col bg-bg">
@@ -168,32 +203,47 @@ export const MainMenuScreen: React.FC = () => {
             </Button>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <PillGroup<TestCategory>
-              value={selectedCategory}
-              onChange={setSelectedCategory}
-              options={categoryOptions}
-            />
-
-            <div className="relative w-full sm:w-64">
-              <Search className="w-4 h-4 text-text-muted absolute start-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={t('menu.searchPlaceholder')}
-                className="w-full ps-9 pe-8 py-2 text-sm bg-surface border border-border rounded-pill text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition-all"
+          <div className="space-y-3">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <PillGroup<TestCategory>
+                value={selectedCategory}
+                onChange={setSelectedCategory}
+                options={categoryOptions}
               />
-              {searchQuery && (
-                <button
-                  type="button"
-                  onClick={() => setSearchQuery('')}
-                  aria-label="Clear search"
-                  className="absolute end-2.5 top-1/2 -translate-y-1/2 p-0.5 text-text-muted hover:text-text-primary cursor-pointer"
-                >
-                  <X className="w-3.5 h-3.5" />
-                </button>
-              )}
+
+              <div className="relative w-full sm:w-64 shrink-0">
+                <Search className="w-4 h-4 text-text-muted absolute start-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={t('menu.searchPlaceholder')}
+                  className="w-full ps-9 pe-8 py-2 text-sm bg-surface border border-border rounded-pill text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition-all"
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery('')}
+                    aria-label="Clear search"
+                    className="absolute end-2.5 top-1/2 -translate-y-1/2 p-0.5 text-text-muted hover:text-text-primary cursor-pointer"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                )}
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2 flex-wrap">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-text-muted me-1">
+                {t('menu.mechanicsLabel')}:
+              </span>
+              <PillGroup<MechanicFilter>
+                size="sm"
+                variant="segmented"
+                value={selectedMechanic}
+                onChange={setSelectedMechanic}
+                options={mechanicOptions}
+              />
             </div>
           </div>
         </section>

@@ -404,5 +404,77 @@
     "count": 10,
     "previewIcon": "general",
     "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "brands_logos",
+    "category": "brands",
+    "count": 10,
+    "previewIcon": "brands",
+    "coverImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=75",
+    "mechanic": "visual"
+  },
+  {
+    "id": "true_false_myths",
+    "category": "myths",
+    "count": 12,
+    "previewIcon": "myths",
+    "coverImage": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=640&q=75",
+    "mode": "true_false",
+    "mechanic": "true_false"
+  },
+  {
+    "id": "higher_lower_world",
+    "category": "higher_lower",
+    "count": 14,
+    "previewIcon": "higher_lower",
+    "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=75",
+    "mode": "higher_lower",
+    "mechanic": "higher_lower"
+  },
+  {
+    "id": "economics_business",
+    "category": "economics",
+    "count": 10,
+    "previewIcon": "economics",
+    "coverImage": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "logic_traps_biases",
+    "category": "general",
+    "count": 10,
+    "previewIcon": "general",
+    "coverImage": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?auto=format&fit=crop&w=640&q=75"
+  },
+  {
+    "id": "road_signs_rules",
+    "category": "road_signs",
+    "count": 10,
+    "previewIcon": "road_signs",
+    "coverImage": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=640&q=75",
+    "mechanic": "visual"
+  },
+  {
+    "id": "audio_music_morse",
+    "category": "audio",
+    "count": 10,
+    "previewIcon": "audio",
+    "coverImage": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=640&q=75",
+    "mode": "audio",
+    "mechanic": "audio"
+  },
+  {
+    "id": "visual_where_is_it",
+    "category": "visual_geo",
+    "count": 10,
+    "previewIcon": "visual_geo",
+    "coverImage": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=640&q=75",
+    "mechanic": "visual"
+  },
+  {
+    "id": "professions_careers",
+    "category": "professions",
+    "count": 10,
+    "previewIcon": "professions",
+    "coverImage": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=640&q=75"
   }
 ]

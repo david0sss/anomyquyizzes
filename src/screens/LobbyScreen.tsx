@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
+  ArrowUpDown,
+  CheckCheck,
   HelpCircle,
   Info,
   Keyboard,
@@ -9,6 +11,7 @@ import {
   Play,
   Radio,
   Timer,
+  Volume2,
   Zap,
 } from 'lucide-react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
@@ -136,6 +139,12 @@ export const LobbyScreen: React.FC = () => {
         <Zap className="w-4 h-4" />
       ) : mode === 'trivia' ? (
         <HelpCircle className="w-4 h-4" />
+      ) : mode === 'true_false' ? (
+        <CheckCheck className="w-4 h-4" />
+      ) : mode === 'higher_lower' ? (
+        <ArrowUpDown className="w-4 h-4" />
+      ) : mode === 'audio' ? (
+        <Volume2 className="w-4 h-4" />
       ) : (
         <Palette className="w-4 h-4" />
       ),

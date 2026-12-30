@@ -33,6 +33,16 @@ const TriviaGameView = lazy(() =>
     default: m.TriviaGameView,
   }))
 );
+const TrueFalseGameView = lazy(() =>
+  import('../components/game/TrueFalseGameView').then((m) => ({
+    default: m.TrueFalseGameView,
+  }))
+);
+const HigherLowerGameView = lazy(() =>
+  import('../components/game/HigherLowerGameView').then((m) => ({
+    default: m.HigherLowerGameView,
+  }))
+);
 import { Button, ConfirmExitModal, FlagBadge, FloatingHud } from '../components/ui';
 import { useGameEngine, type GameSummary } from '../hooks/useGameEngine';
 import { useTimer } from '../hooks/useTimer';
@@ -624,7 +634,35 @@ export const GameScreen: React.FC = () => {
 
   const sessionKey = `${quiz.id}-${settings.mode}-${settings.questionType}-${settings.timerEnabled}`;
 
-  if (settings.mode === 'trivia' && quiz.triviaQuestions?.length) {
+  if (settings.mode === 'true_false' && quiz.triviaQuestions?.length) {
+    return (
+      <Suspense
+        fallback={
+          <div className="min-h-screen bg-bg flex items-center justify-center">
+            <div className="w-7 h-7 rounded-full border-2 border-border-strong border-t-accent animate-spin" />
+          </div>
+        }
+      >
+        <TrueFalseGameView key={sessionKey} quiz={quiz} settings={settings} />
+      </Suspense>
+    );
+  }
+
+  if (settings.mode === 'higher_lower' && quiz.higherLowerItems?.length) {
+    return (
+      <Suspense
+        fallback={
+          <div className="min-h-screen bg-bg flex items-center justify-center">
+            <div className="w-7 h-7 rounded-full border-2 border-border-strong border-t-accent animate-spin" />
+          </div>
+        }
+      >
+        <HigherLowerGameView key={sessionKey} quiz={quiz} settings={settings} />
+      </Suspense>
+    );
+  }
+
+  if ((settings.mode === 'trivia' || settings.mode === 'audio') && quiz.triviaQuestions?.length) {
     return (
       <Suspense
         fallback={

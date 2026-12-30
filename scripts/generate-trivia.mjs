@@ -11,6 +11,7 @@ import { PACK_1_QUIZZES } from './trivia-packs/pack1-geo-science-space.mjs';
 import { PACK_2_QUIZZES } from './trivia-packs/pack2-history-tech.mjs';
 import { PACK_3_QUIZZES } from './trivia-packs/pack3-culture-pop.mjs';
 import { PACK_4_QUIZZES } from './trivia-packs/pack4-sports-food-logic.mjs';
+import { PACK_5_QUIZZES } from './trivia-packs/pack5-9-new-modes.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -960,6 +961,7 @@ const ALL_TRIVIA_QUIZZES = [
   ...PACK_2_QUIZZES,
   ...PACK_3_QUIZZES,
   ...PACK_4_QUIZZES,
+  ...PACK_5_QUIZZES,
 ];
 
 // Data integrity checks
@@ -970,9 +972,28 @@ for (const quiz of ALL_TRIVIA_QUIZZES) {
     throw new Error(`Duplicate or empty quiz id: ${quiz.id}`);
   }
   seenQuizIds.add(quiz.id);
+
+  if (Array.isArray(quiz.higherLowerItems)) {
+    if (quiz.higherLowerItems.length < 8) {
+      throw new Error(`Higher/Lower quiz ${quiz.id} has too few items`);
+    }
+    for (const item of quiz.higherLowerItems) {
+      if (!item.id || seenQuestionIds.has(item.id)) {
+        throw new Error(`Duplicate or empty item id: ${item.id} in ${quiz.id}`);
+      }
+      seenQuestionIds.add(item.id);
+      const en = item.locales?.en;
+      if (!en?.name?.trim() || !en?.subtitle?.trim() || !en?.unit?.trim() || typeof item.value !== 'number') {
+        throw new Error(`Invalid Higher/Lower item ${quiz.id}:${item.id}`);
+      }
+    }
+    continue;
+  }
+
   if (!Array.isArray(quiz.questions) || quiz.questions.length < 8) {
     throw new Error(`Quiz ${quiz.id} has too few questions: ${quiz.questions?.length}`);
   }
+  const expectedOpts = quiz.mode === 'true_false' ? 2 : 4;
   for (const item of quiz.questions) {
     if (!item.id || seenQuestionIds.has(item.id)) {
       throw new Error(`Duplicate or empty question id: ${item.id} in ${quiz.id}`);
@@ -982,10 +1003,10 @@ for (const quiz of ALL_TRIVIA_QUIZZES) {
     if (!en || !en.question?.trim() || !en.explanation?.trim()) {
       throw new Error(`Missing question/explanation in ${quiz.id}:${item.id}`);
     }
-    if (!Array.isArray(en.options) || en.options.length !== 4 || en.options.some((o) => !o?.trim())) {
+    if (!Array.isArray(en.options) || en.options.length !== expectedOpts || en.options.some((o) => !o?.trim())) {
       throw new Error(`Invalid options array in ${quiz.id}:${item.id}`);
     }
-    if (typeof item.correctIndex !== 'number' || item.correctIndex < 0 || item.correctIndex > 3) {
+    if (typeof item.correctIndex !== 'number' || item.correctIndex < 0 || item.correctIndex >= expectedOpts) {
       throw new Error(`Invalid correctIndex in ${quiz.id}:${item.id}`);
     }
   }
@@ -994,11 +1015,38 @@ for (const quiz of ALL_TRIVIA_QUIZZES) {
 const registry = [];
 
 for (const quiz of ALL_TRIVIA_QUIZZES) {
+  const mode = quiz.mode ?? 'trivia';
+  const mechanic = quiz.mechanic ?? 'trivia';
+
+  if (Array.isArray(quiz.higherLowerItems)) {
+    const entities = quiz.higherLowerItems.map((item) => ({ id: item.id }));
+    const config = {
+      id: quiz.id,
+      category: quiz.category,
+      availableModes: [mode],
+      availableQuestionTypes: ['name'],
+      previewIcon: quiz.previewIcon,
+      entities,
+      higherLowerItems: quiz.higherLowerItems,
+    };
+    fs.writeFileSync(path.join(OUT_DIR, `${quiz.id}.json`), JSON.stringify(config));
+    registry.push({
+      id: quiz.id,
+      category: quiz.category,
+      count: Math.max(1, quiz.higherLowerItems.length - 1),
+      previewIcon: quiz.previewIcon,
+      coverImage: quiz.coverImage,
+      mode,
+      mechanic,
+    });
+    continue;
+  }
+
   const entities = quiz.questions.map((item) => ({ id: item.id }));
   const config = {
     id: quiz.id,
     category: quiz.category,
-    availableModes: ['trivia'],
+    availableModes: [mode],
     availableQuestionTypes: ['name'],
     previewIcon: quiz.previewIcon,
     entities,
@@ -1016,6 +1064,8 @@ for (const quiz of ALL_TRIVIA_QUIZZES) {
     count: quiz.questions.length,
     previewIcon: quiz.previewIcon,
     coverImage: quiz.coverImage,
+    ...(mode !== 'trivia' ? { mode } : {}),
+    ...(mechanic !== 'trivia' ? { mechanic } : {}),
   });
 }
 

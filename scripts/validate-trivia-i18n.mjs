@@ -39,7 +39,18 @@ for (const lang of ALL_LANGS) {
 
 for (const entry of registry) {
   const quiz = JSON.parse(fs.readFileSync(path.join(TRIVIA_DIR, `${entry.id}.json`), 'utf8'));
-  const enQuestions = quiz.triviaQuestions ?? [];
+  const enQuestions = Array.isArray(quiz.higherLowerItems)
+    ? quiz.higherLowerItems.map((h) => ({
+        id: h.id,
+        locales: {
+          en: {
+            question: h.locales.en.name,
+            options: [h.locales.en.subtitle],
+            explanation: h.locales.en.unit,
+          },
+        },
+      }))
+    : quiz.triviaQuestions ?? [];
 
   for (const lang of ALL_LANGS) {
     let map = null;
@@ -87,10 +98,14 @@ for (const entry of registry) {
         errors.push(`[empty-explanation] ${entry.id}/${lang}:${q.id}`);
       }
       if (lang !== 'en') {
-        if (item.question.trim().toLowerCase() === enItem.question.trim().toLowerCase()) {
+        const isShortProperOrUnit = (s) =>
+          /^(USD|km\/h|m|km)$/i.test(s.trim()) ||
+          (s.trim().split(/\s+/).length <= 3 && s.trim().split(/\s+/).every((w) => /^[\p{Lu}0-9"'(]/u.test(w)));
+
+        if (!isShortProperOrUnit(enItem.question) && item.question.trim().toLowerCase() === enItem.question.trim().toLowerCase()) {
           errors.push(`[untranslated-question] ${entry.id}/${lang}:${q.id}`);
         }
-        if (item.explanation.trim().toLowerCase() === enItem.explanation.trim().toLowerCase()) {
+        if (!isShortProperOrUnit(enItem.explanation) && item.explanation.trim().toLowerCase() === enItem.explanation.trim().toLowerCase()) {
           errors.push(`[untranslated-explanation] ${entry.id}/${lang}:${q.id}`);
         }
         const allOptionsNumericOrShort = enItem.options.every((o) => /^[\d\s.,%+$°−–/-]{1,12}$/.test(o.trim()));

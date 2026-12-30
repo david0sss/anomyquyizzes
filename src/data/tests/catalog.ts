@@ -4,7 +4,9 @@ import scienceEntries from './science-registry.json';
 import triviaEntries from './trivia-registry.json';
 import type {
   EntityLocalization,
+  GameMode,
   Language,
+  MechanicFilter,
   PreviewIconType,
   QuizConfig,
   QuizMeta,
@@ -31,6 +33,8 @@ interface TriviaRawEntry {
   count: number;
   previewIcon: PreviewIconType;
   coverImage?: string;
+  mode?: GameMode;
+  mechanic?: Exclude<MechanicFilter, 'all'>;
 }
 
 const configCache = new Map<string, QuizConfig>();
@@ -58,11 +62,12 @@ const triviaQuizzes: QuizMeta[] = (triviaEntries as TriviaRawEntry[]).map((entry
   id: entry.id,
   category: entry.category,
   count: entry.count,
-  availableModes: ['trivia'],
+  availableModes: [entry.mode ?? 'trivia'],
   availableQuestionTypes: ['name'],
   previewIcon: entry.previewIcon,
   coverImage: entry.coverImage,
   isTrivia: true,
+  mechanic: entry.mechanic ?? 'trivia',
   loadConfig: () => fetchQuizMetaJson(`/quizzes/trivia/${entry.id}.json`),
 }));
 

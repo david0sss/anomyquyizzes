@@ -1,8 +1,14 @@
 import React from 'react';
 import {
   Activity,
+  ArrowUpDown,
+  Award,
+  Briefcase,
+  CheckCheck,
+  Coins,
   Compass,
   Cpu,
+  Eye,
   Film,
   Flag,
   Globe,
@@ -17,9 +23,11 @@ import {
   Orbit,
   Palette,
   Palmtree,
+  Signpost,
   Sparkles,
   Sun,
   Trophy,
+  Volume2,
   Waves,
 } from 'lucide-react';
 import type { PreviewIconType } from '../../types/quiz';
@@ -128,6 +136,22 @@ export const QuizPreviewIcon: React.FC<QuizPreviewIconProps> = ({ icon }) => {
         return <Film className="w-9 h-9" strokeWidth={1.5} />;
       case 'sports':
         return <Trophy className="w-9 h-9" strokeWidth={1.5} />;
+      case 'brands':
+        return <Award className="w-9 h-9" strokeWidth={1.5} />;
+      case 'myths':
+        return <CheckCheck className="w-9 h-9" strokeWidth={1.5} />;
+      case 'higher_lower':
+        return <ArrowUpDown className="w-9 h-9" strokeWidth={1.5} />;
+      case 'economics':
+        return <Coins className="w-9 h-9" strokeWidth={1.5} />;
+      case 'road_signs':
+        return <Signpost className="w-9 h-9" strokeWidth={1.5} />;
+      case 'audio':
+        return <Volume2 className="w-9 h-9" strokeWidth={1.5} />;
+      case 'visual_geo':
+        return <Eye className="w-9 h-9" strokeWidth={1.5} />;
+      case 'professions':
+        return <Briefcase className="w-9 h-9" strokeWidth={1.5} />;
       case 'cis':
       default:
         return <Map className="w-9 h-9" strokeWidth={1.5} />;

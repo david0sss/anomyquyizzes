@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
@@ -29,6 +29,13 @@ import type {
   TriviaQuestion,
 } from '../../types/quiz';
 import { Button, Card, ConfirmExitModal, FloatingHud } from '../ui';
+
+const QuizVisualGraphic = lazy(() =>
+  import('./QuizVisualGraphic').then((m) => ({ default: m.QuizVisualGraphic }))
+);
+const AudioPromptBox = lazy(() =>
+  import('./AudioPromptBox').then((m) => ({ default: m.AudioPromptBox }))
+);
 
 function shuffleQuestions(items: TriviaQuestion[]): TriviaQuestion[] {
   const arr = [...items];
@@ -289,6 +296,26 @@ export const TriviaGameView: React.FC<TriviaGameViewProps> = ({ quiz, settings }
             <h1 className="text-lg sm:text-2xl font-bold text-text-primary leading-snug text-start">
               {localized.question}
             </h1>
+
+            {currentQuestion.visualKey && (
+              <Suspense
+                fallback={
+                  <div className="h-36 rounded-xl bg-surface-muted/40 animate-pulse" />
+                }
+              >
+                <QuizVisualGraphic visualKey={currentQuestion.visualKey} />
+              </Suspense>
+            )}
+
+            {currentQuestion.audioSpec && (
+              <Suspense
+                fallback={
+                  <div className="h-20 rounded-xl bg-surface-muted/40 animate-pulse" />
+                }
+              >
+                <AudioPromptBox spec={currentQuestion.audioSpec} />
+              </Suspense>
+            )}
 
             <div className="space-y-3">
               {localized.options.map((optionText, idx) => {

@@ -101,7 +101,15 @@ export const ResultsScreen: React.FC = () => {
   }, [testId, meta]);
 
   useEffect(() => {
-    if (!quiz?.triviaQuestions?.length || quiz.triviaQuestions[0]?.locales[lang]) {
+    if (!quiz) {
+      setTriviaLocaleMap(null);
+      return;
+    }
+    const hasQuestions = Boolean(quiz.triviaQuestions?.length || quiz.higherLowerItems?.length);
+    const hasInline = Boolean(
+      quiz.triviaQuestions?.[0]?.locales[lang] || quiz.higherLowerItems?.[0]?.locales[lang]
+    );
+    if (!hasQuestions || hasInline) {
       setTriviaLocaleMap(null);
       return;
     }
@@ -140,6 +148,7 @@ export const ResultsScreen: React.FC = () => {
 
   const entityMap = new Map((quiz?.entities ?? []).map((e) => [e.id, e]));
   const triviaMap = new Map((quiz?.triviaQuestions ?? []).map((q) => [q.id, q]));
+  const hlMap = new Map((quiz?.higherLowerItems ?? []).map((h) => [h.id, h]));
 
   const mistakes = summary.results
     .filter((r) => r.status !== 'correct')
@@ -316,6 +325,35 @@ export const ResultsScreen: React.FC = () => {
             ) : (
               <div className="max-h-64 overflow-y-auto divide-y divide-border rounded-lg border border-border bg-surface">
                 {mistakes.map((item) => {
+                  const hlItem = hlMap.get(item.entityId);
+                  if (hlItem) {
+                    const loaded = triviaLocaleMap?.[hlItem.id];
+                    const name = loaded?.question ?? (hlItem.locales[lang] ?? hlItem.locales.en)?.name ?? hlItem.id;
+                    const unit = loaded?.explanation ?? (hlItem.locales[lang] ?? hlItem.locales.en)?.unit ?? '';
+                    return (
+                      <div
+                        key={item.entityId}
+                        className="px-3.5 py-2.5 flex items-center justify-between gap-3 text-sm"
+                      >
+                        <div className="min-w-0 text-start">
+                          <span className="font-medium text-text-primary block truncate">
+                            {name}
+                          </span>
+                          <span className="text-text-muted text-xs block mt-0.5">
+                            {hlItem.displayValue} {unit}
+                          </span>
+                        </div>
+                        <span
+                          className={`shrink-0 px-2.5 py-0.5 rounded-pill text-xs font-medium ${getBadgeClasses(
+                            item.status
+                          )}`}
+                        >
+                          {renderBadgeLabel(item)}
+                        </span>
+                      </div>
+                    );
+                  }
+
                   const triviaQ = triviaMap.get(item.entityId);
                   if (triviaQ) {
                     const qLoc = resolveTriviaQuestionText(triviaQ, lang, triviaLocaleMap);

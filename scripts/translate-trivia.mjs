@@ -57,6 +57,7 @@ const cleanLine = (s) => s.replace(/\r?\n/g, ' ').trim();
 
 async function translateQuestion(q, tl) {
   const en = q.locales.en;
+  const optCount = en.options.length;
   const lines = [cleanLine(en.question), ...en.options.map(cleanLine), cleanLine(en.explanation)];
 
   const joined = await gtRequest(lines.join('\n'), tl);
@@ -65,8 +66,8 @@ async function translateQuestion(q, tl) {
   if (parts.length === lines.length && parts.every((p) => p.length > 0)) {
     return {
       question: parts[0],
-      options: parts.slice(1, 5),
-      explanation: parts[5],
+      options: parts.slice(1, 1 + optCount),
+      explanation: parts[1 + optCount],
     };
   }
 
@@ -77,8 +78,8 @@ async function translateQuestion(q, tl) {
   }
   return {
     question: individual[0],
-    options: individual.slice(1, 5),
-    explanation: individual[5],
+    options: individual.slice(1, 1 + optCount),
+    explanation: individual[1 + optCount],
   };
 }
 
@@ -88,6 +89,7 @@ async function translateQuestion(q, tl) {
  */
 async function translateQuizBatch(questions, tl) {
   const allLines = [];
+  const stride = 2 + questions[0].locales.en.options.length;
   for (const q of questions) {
     const en = q.locales.en;
     allLines.push(cleanLine(en.question), ...en.options.map(cleanLine), cleanLine(en.explanation));
@@ -97,12 +99,13 @@ async function translateQuizBatch(questions, tl) {
   const parts = joined.split('\n').map((s) => s.trim());
 
   if (parts.length === allLines.length && parts.every((p) => p.length > 0)) {
-    return questions.map((_, idx) => {
-      const base = idx * 6;
+    return questions.map((q, idx) => {
+      const optCount = q.locales.en.options.length;
+      const base = idx * stride;
       return {
         question: parts[base],
-        options: parts.slice(base + 1, base + 5),
-        explanation: parts[base + 5],
+        options: parts.slice(base + 1, base + 1 + optCount),
+        explanation: parts[base + 1 + optCount],
       };
     });
   }
@@ -111,14 +114,14 @@ async function translateQuizBatch(questions, tl) {
   return mapConcurrent(questions, 3, (q) => translateQuestion(q, tl));
 }
 
-function isFileValid(filePath, expectedIds) {
+function isFileValid(filePath, expectedIds, expectedOptCount = 4) {
   if (!fs.existsSync(filePath)) return false;
   try {
     const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     for (const id of expectedIds) {
       const item = data[id];
       if (!item || !item.question?.trim() || !item.explanation?.trim()) return false;
-      if (!Array.isArray(item.options) || item.options.length !== 4 || item.options.some((o) => !o?.trim())) {
+      if (!Array.isArray(item.options) || item.options.length !== expectedOptCount || item.options.some((o) => !o?.trim())) {
         return false;
       }
     }
@@ -149,20 +152,32 @@ async function main() {
   for (const entry of registry) {
     const quizPath = path.join(TRIVIA_DIR, `${entry.id}.json`);
     const quiz = JSON.parse(fs.readFileSync(quizPath, 'utf8'));
-    const questions = quiz.triviaQuestions ?? [];
+    const questions = Array.isArray(quiz.higherLowerItems)
+      ? quiz.higherLowerItems.map((h) => ({
+          id: h.id,
+          locales: {
+            en: {
+              question: h.locales.en.name,
+              options: [h.locales.en.subtitle],
+              explanation: h.locales.en.unit,
+            },
+          },
+        }))
+      : quiz.triviaQuestions ?? [];
     const expectedIds = questions.map((q) => q.id);
+    const expectedOptCount = questions[0]?.locales?.en?.options?.length ?? 4;
     const quizI18nDir = path.join(I18N_DIR, entry.id);
     fs.mkdirSync(quizI18nDir, { recursive: true });
 
     for (const lang of TARGET_LANGS) {
       const outPath = path.join(quizI18nDir, `${lang}.json`);
-      if (isFileValid(outPath, expectedIds)) {
+      if (isFileValid(outPath, expectedIds, expectedOptCount)) {
         skippedCount++;
         continue;
       }
 
       // Preserve hand-crafted inline locale if all questions already have it
-      if (questions.every((q) => q.locales?.[lang]?.question && q.locales[lang].options?.length === 4)) {
+      if (questions.every((q) => q.locales?.[lang]?.question && q.locales[lang].options?.length === expectedOptCount)) {
         const map = {};
         for (const q of questions) {
           map[q.id] = q.locales[lang];

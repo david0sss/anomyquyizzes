@@ -17,9 +17,34 @@ export type TestCategory =
   | 'general'
   | 'pop_culture'
   | 'sports'
+  | 'brands'
+  | 'myths'
+  | 'higher_lower'
+  | 'economics'
+  | 'road_signs'
+  | 'audio'
+  | 'visual_geo'
+  | 'professions'
   | 'other';
 
-export type GameMode = 'click' | 'type_targeted' | 'type_blitz' | 'draw_flag' | 'trivia';
+export type GameMode =
+  | 'click'
+  | 'type_targeted'
+  | 'type_blitz'
+  | 'draw_flag'
+  | 'trivia'
+  | 'true_false'
+  | 'higher_lower'
+  | 'audio';
+
+export type MechanicFilter =
+  | 'all'
+  | 'trivia'
+  | 'true_false'
+  | 'higher_lower'
+  | 'audio'
+  | 'visual'
+  | 'map';
 
 export type QuestionType = 'name' | 'capital' | 'flag' | 'coatOfArms';
 
@@ -117,7 +142,23 @@ export type PreviewIconType =
   | 'tech'
   | 'general'
   | 'pop_culture'
-  | 'sports';
+  | 'sports'
+  | 'brands'
+  | 'myths'
+  | 'higher_lower'
+  | 'economics'
+  | 'road_signs'
+  | 'audio'
+  | 'visual_geo'
+  | 'professions';
+
+export interface AudioSpec {
+  kind: 'tone' | 'interval' | 'chord' | 'scale' | 'morse' | 'rhythm' | 'siren';
+  notes?: number[];
+  waveform?: 'sine' | 'triangle' | 'square' | 'sawtooth';
+  morseCode?: string;
+  tempoMs?: number;
+}
 
 export interface TriviaLocalizedText {
   question: string;
@@ -128,7 +169,16 @@ export interface TriviaLocalizedText {
 export interface TriviaQuestion {
   id: string;
   correctIndex: number;
+  visualKey?: string;
+  audioSpec?: AudioSpec;
   locales: Record<string, TriviaLocalizedText>;
+}
+
+export interface HigherLowerItem {
+  id: string;
+  value: number;
+  displayValue: string;
+  locales: Record<string, { name: string; subtitle: string; unit: string }>;
 }
 
 export interface QuizMeta {
@@ -141,8 +191,10 @@ export interface QuizMeta {
   coverImage?: string;
   /** Present on Admin-1 country region quizzes (ISO-2 uppercase, e.g. 'BE', 'JP') */
   countryIso2?: string;
-  /** True for multiple-choice trivia quizzes */
+  /** True for non-map quizzes (trivia, true/false, higher/lower, audio, visual) */
   isTrivia?: boolean;
+  /** Mechanic tag for catalog filtering */
+  mechanic?: Exclude<MechanicFilter, 'all'>;
   loadConfig: () => Promise<QuizConfig>;
 }
 
@@ -154,8 +206,10 @@ export interface QuizConfig {
   previewIcon?: PreviewIconType;
   mapSource?: MapSource;
   entities: QuizEntity[];
-  /** Multiple-choice trivia questions (when mode includes 'trivia') */
+  /** Multiple-choice / True-False / Audio / Visual trivia questions */
   triviaQuestions?: TriviaQuestion[];
+  /** Higher or Lower comparison items */
+  higherLowerItems?: HigherLowerItem[];
   /** Optional per-quiz localized entity names loaded from public/maps/*.meta.json */
   localEntities?: Record<string, Record<string, EntityLocalization>>;
 }
